@@ -1,10 +1,11 @@
 The search function passes in a lot of variables, and I wanted to get down on paper what each one is, and what it does. This is as much for my own deeper understanding of the code as it is to share with others:
 
 `def search(self, results, media, lang):`
-This is found in \__init\__.py. I don't see it called or referenced anywhere else, so I think this is basic structure that Plex uses to pull an agent's search function. It is likely definited by Plex and cannot be altered.
+This is found in \_\_init\_\_.py. I don't see it called or referenced anywhere else, so I think this is basic structure that Plex uses to pull an agent's search function. It is likely definited by Plex and cannot be altered.
 
 `results = PAsearchSites.??????????.search(results,encodedTitle,title,searchTitle,siteNum,lang,searchByDateActor,searchDate,searchAll,searchSiteID)`
-This function call is found a little further down into __init__.search function, and it basically references another function, also named **search**, but in a different file. This is how Phoenix created a dedicated search function for each site that is supported. A lot of things get passed to these individual search functions, and is the main reason for making this page.
+
+This function call is found a little further down into \_\_init\_\_.search function, and it basically references another function, also named **search**, but in a different file. This is how Phoenix created a dedicated search function for each site that is supported. A lot of things get passed to these individual search functions, and is the main reason for making this page.
 
 Here is my understanding of each variable passed, in no particular order:
 
