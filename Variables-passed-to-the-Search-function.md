@@ -28,3 +28,19 @@ Here is my understanding of each variable passed, in no particular order:
 **lang** = this is passed in to the top level search function along with **result**, and I never see it manipulated, only added to **result** and returned to Plex.
 
 **siteNum** = I'm not sure I fully understand the need for this. In the PAsearchSites.getSearchSettings() function discussed above, the way it matches the site name at the beginning of the **title** is by looping through all the sites listed in the searchSites[] variable and comparing those words to the words in **title**. If it finds a match, it returns the ID as **searchSiteID**. This appears to do the same thing, looping through all the sites again and just checking if the **searchSiteID** goes with that search function. Couldn't we just take this second loop out, match everything by the **searchSiteID** that we've already found and save a bunch of CPU cycles? At best, I can see the **siteNum** loop being used when **searchSiteID** == 9999, but we shouldn't have to do this again if we already found a **searchSiteID**... Somebody help me out with the logic here.
+
+
+
+Alright, so now some personal thoughts:
+1. I don't see any reason to pass binary variables (like the True/False flag for searchAll or searchByDateActor). When you're coding the search function inside your specific site file, instead of
+`if searchAll:`
+You can just as easily do
+`if searchSiteID == 9999:`
+
+and get the exact same result. One less variable to pass around. The same concept applies to searchByDateActor and using searchDate. I will probably work to eliminate those variables just to tidy up the code.
+
+2. I see now how searchByDateActor is being used, and I can probably increase the matching scores on a bunch of sites I've added recently. Basically if that passes as True, the search function scores the releaseDate of the search result vs. the searchDate passed into the search function. Well I've been going back and making sure all my search results pull the releaseDate, because I wanted it displayed in the result, but I haven't been using it to adjust the score in any way. I'll rework my code to do that...
+
+3. I'll probably tinker with removing siteNum as well. I feel it just adds extra cycles to the code that aren't necessary. And as we add more and more sites to the supported list, having the code be as efficient as possible will mean quicker returns when searching for results. I'm already seeing long wait times when I try searching a site and misspell the site name (where it's basically doing a searchAll search). Side note, I've also noticed I never get results from searchAll searches, and I think it's because it hits LesbianX and dies due to the SSLv3 error.
+
+4. I found a neat piece of code in the BangBros search function that grabs 2 pages worth of results. Some websites' search function returns 4 results per page, some returns 20. If a website's per-page returns are low, we can grab results from a few extra pages to pad that out some.
