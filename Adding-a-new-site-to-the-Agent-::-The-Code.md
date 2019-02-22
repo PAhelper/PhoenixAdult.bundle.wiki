@@ -4,21 +4,21 @@ The site code file has 2 major functions, one to search() for results on your ne
 
 A small example of a search function might look like this:
 
-`def search(results,encodedTitle,title,searchTitle,siteNum,lang,searchByDateActor,searchDate,searchSiteID):`
-`    if searchSiteID != 9999:`
-`        siteNum = searchSiteID`
-`    searchResults = HTML.ElementFromURL(PAsearchSites.getSearchSearchURL(siteNum) + encodedTitle )`
-`    for searchResult in searchResults.xpath('//div[@class="sceneWrapper"]'):`
-`        titleNoFormatting = searchResult.xpath('.//div[@class="sceneTitle"]')[0].text_content().strip()`
-`        releaseDate = parse(searchResult.xpath('.//div[@class="reldate"]')[0].text_content().strip()).strftime('%Y-%m-%d')`
-`        curID = searchResult.xpath('.//a').get('href').replace('/','_').replace('?','!')`
-`        if searchDate:`
-`            score = 100 - Util.LevenshteinDistance(searchDate, releaseDate)`
-`        else:`
-`            score = 100 - Util.LevenshteinDistance(searchTitle.lower(), titleNoFormatting.lower())`
-
-`        results.Append(MetadataSearchResult(id = curID + "|" + str(siteNum), name = titleNoFormatting + " [" + PAsearchSites.getSearchSiteName(siteNum) + "] " + releaseDate , score = score, lang = lang ))`
-`    return results`
+> def search(results,encodedTitle,title,searchTitle,siteNum,lang,searchByDateActor,searchDate,searchSiteID):
+>     if searchSiteID != 9999:
+>         siteNum = searchSiteID
+>     searchResults = HTML.ElementFromURL(PAsearchSites.getSearchSearchURL(siteNum) + encodedTitle )
+>     for searchResult in searchResults.xpath('//div[@class="sceneWrapper"]'):
+>         titleNoFormatting = searchResult.xpath('.//div[@class="sceneTitle"]')[0].text_content().strip()
+>         releaseDate = parse(searchResult.xpath('.//div[@class="reldate"]')[0].text_content().strip()).strftime('%Y-%m-%d')
+>         curID = searchResult.xpath('.//a').get('href').replace('/','_').replace('?','!')
+>         if searchDate:
+>             score = 100 - Util.LevenshteinDistance(searchDate, releaseDate)
+>         else:
+>             score = 100 - Util.LevenshteinDistance(searchTitle.lower(), titleNoFormatting.lower())
+> 
+>         results.Append(MetadataSearchResult(id = curID + "|" + str(siteNum), name = titleNoFormatting + " [" + PAsearchSites.getSearchSiteName(siteNum) + "] " + releaseDate , score = score, lang = lang ))
+>     return results
 
 Let's break this down so we understand each piece:
 
