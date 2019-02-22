@@ -1,0 +1,3 @@
+The code is by far the most complicated of the three steps. I would suggest either starting with an existing code file (usually named siteSomething.py or networkSomething.py). The newer files often contain the best code, so try to copy one that has the newest Modified Date as your template to begin.
+
+The site code file has 2 major functions, one to search() for results on your new site, and one to update metadata once a specific result is matched. The best case scenario is to use the original site's own search function
