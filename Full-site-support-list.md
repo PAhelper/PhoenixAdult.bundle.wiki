@@ -57,137 +57,136 @@
 #### - Blacked *Title Search *Date/Actor Search
 #### - BlackedRaw *Title Search *Date/Actor Search
 #### - Brazzers Network *Title Search
--   Moms in Control
--   Pornstars Like It Big
--   Big Tits at Work
--   Big Tits at School
+-   Asses In Public
 -   Baby Got Boobs
--   Real Wife Stories
--   Teens Like It Big
--   ZZ Series
--   Mommy Got Boobs
--   Milfs Like It Big
+-   Big Butts like it big
+-   Big Tits at School
+-   Big Tits at Work
+-   Big Tits in Sports
 -   Big Tits in Uniform
+-   Big Wet Butts
+-   Busty and Real
+-   Busty Z
+-   Butts and Blacks
+-   CFNM Clothed Female Male Nude
+-   Dirty Masseur
 -   Doctor Adventures
 -   Exxtra
--   Big Tits in Sports
--   Big Butts like it big
--   Big Wet Butts
--   Dirty Masseur
 -   Hot and Mean
--   Shes Gonna Squirt
--   Asses In Public
--   Busty Z
--   Busty and Real
 -   Hot Chicks Big Asses
--   CFNM Clothed Female Male Nude
--   Teens Like It Black
+-   Milfs Like It Big
+-   Mommy Got Boobs
+-   Moms in Control
+-   Pornstars Like It Big
 -   Racks and Blacks
--   Butts and Blacks
+-   Real Wife Stories
+-   Shes Gonna Squirt
+-   Teens Like It Big
+-   Teens Like It Black
 -   ZZ Series
 #### - Kelly Madison *Title Search *Date/Actor Search
 #### - LegalPorno *Title Search
 #### - Naughty America Network *Date/Actor Search
--   Anal College
--   Watch Your Wife
--   My Friends Hot Mom
--   LA Sluts
--   Big Cock Bully
--   Slut Stepsister
--   Slut Stepmom
--   Teens Love Cream
--   Latina Stepmom
--   My First Sex Teacher
--   Seduced By A Cougar
--   My Daughters Hot Friend
--   My Wife is My Pornstar
--   Tonights Girlfriend Class
--   Wives on Vacation
--   My Sisters Hot Friend
--   Naughty Weddings
--   Dirty Wives Club
--   My Dads Hot Girlfriend
--   My Girl Loves Anal
--   Lesbian Girl on Girl
--   Naughty Office
--   I have a Wife
--   Naughty Bookworms
--   Housewife 1 on 1
--   My Wifes Hot Friend
--   Latin Adultery
--   Ass Masterpiece
 -   2 Chicks Same Time
--   My Friends Hot Girl
--   Neighbor Affair
--   My Girlfriends Busty Friend
--   Naughty Athletics
--   My Naughty Massage
--   Fast Times
--   The Passenger
--   Milf Sugar Babes Classic
--   Perfect Fucking Strangers Classic
--   Asian 1 on 1
 -   American Daydreams
--   SoCal Coeds
--   Naughty Country Girls
+-   Anal College
+-   Asian 1 on 1
+-   Ass Masterpiece
+-   Big Cock Bully
 -   Diary of a Milf
--   Naughty Rich Girls
--   My Naughty Latin Maid
--   Naughty America
 -   Diary of a Nanny
--   Naughty Flipside
--   Live Party Girl
--   Live Naughty Student
--   Live Naughty Secretary
+-   Dirty Wives Club
+-   Fast Times
+-   Housewife 1 on 1
+-   I have a Wife
+-   LA Sluts
+-   Latin Adultery
+-   Latina Stepmom
+-   Lesbian Girl on Girl
 -   Live Gym Cam
--   Live Naughty Teacher
 -   Live Naughty Milf
 -   Live Naughty Nurse
+-   Live Naughty Secretary
+-   Live Naughty Student
+-   Live Naughty Teacher
+-   Live Party Girl
+-   Milf Sugar Babes Classic
+-   My Dads Hot Girlfriend
+-   My Daughters Hot Friend
+-   My First Sex Teacher
+-   My Friends Hot Girl
+-   My Friends Hot Mom
+-   My Girlfriends Busty Friend
+-   My Girl Loves Anal
+-   My Naughty Latin Maid
+-   My Naughty Massage
+-   My Sisters Hot Friend
+-   My Wife is My Pornstar
+-   My Wifes Hot Friend
+-   Naughty America
+-   Naughty Athletics
+-   Naughty Bookworms
+-   Naughty Country Girls
+-   Naughty Flipside
+-   Naughty Office
+-   Naughty Rich Girls
+-   Naughty Weddings
+-   Neighbor Affair
+-   Perfect Fucking Strangers Classic
+-   Seduced By A Cougar
+-   Slut Stepmom
+-   Slut Stepsister
+-   SoCal Coeds
+-   Teens Love Cream
+-   The Passenger
+-   Tonights Girlfriend Class
+-   Watch Your Wife
+-   Wives on Vacation
 #### - Porndoe Premium Network *Title Search *Date/Actor Search
--   Porndoe Premium
--   The White Boxxx
--   Scam Angels
--   Chicas Loca
--   Her Limit
 -   A Girl Knows
--   Porno Academie
--   Xchimera
--   Carne Del Mercado
--   XXXShades
--   BumsBus
--   Bitches Abroad
--   La Cochonne
--   Crowd Bondage
--   Relaxxxed
--   My Naughty Album
--   Tu Venganza
--   Bums Buero
--   Los Consoladores
--   Quest for Orgasm
--   Transbella
--   Her Big Ass
--   Narcos X
--   Fucked In Traffic
--   Las Folladoras
 -   Badtime Stories
--   Exposed Casting
--   Kinky Inlaws
--   Doe Projects
--   Porndoepedia
--   Casting Francais
+-   Bitches Abroad
 -   Bums Besuch
--   Special Feet Force
--   Trans Taboo
--   Operacion Limpieza
--   La Novice
+-   Bums Buero
+-   BumsBus
+-   Carne Del Mercado
 -   Casting Alla Italiana
--   PinUp Sex
--   Hausfrau Ficken
+-   Casting Francais
+-   Chicas Loca
+-   Crowd Bondage
 -   Deutchland Report
+-   Doe Projects
+-   Exposed Casting
+-   Fucked In Traffic
+-   Hausfrau Ficken
+-   Her Big Ass
+-   Her Limit
+-   Kinky Inlaws
+-   La Cochonne
+-   La Novice
+-   Las Folladoras
+-   Los Consoladores
+-   My Naughty Album
+-   Narcos X
+-   Operacion Limpieza
+-   PinUp Sex
+-   Porndoepedia
+-   Porndoe Premium
+-   Porno Academie
+-   Quest for Orgasm
 -   Reife Swinger
+-   Relaxxxed
+-   Scam Angels
 -   Scambisti Maturi
+-   Special Feet Force
 -   STG
+-   The White Boxxx
+-   Transbella
+-   Trans Taboo
+-   Tu Venganza
+-   Xchimera
 -   XXX Omas
+-   XXXShades
 #### - PornFidelity *Title Search *Date/Actor Search
 #### - Reality Kings Network *Title Search
 -   40 Inch Plus
@@ -236,34 +235,34 @@
 -   We Live Together
 -   Wives in Pantyhose
 #### - TeamSkeet Network *Title Search *Date/Actor Search
--   Exxxtra small
--   Teen Pies
--   Innocent High
--   Teen Curves
+-   Badmilfs
+-   BraceFaced
 -   CFNM Teens
--   Teens Love Anal
+-   Dyked
+-   Exxxtra small
+-   Gingerpatch
+-   Her Freshman Year
+-   Innocent High
+-   Lust HD
 -   My Babysitters Club
--   She's New
--   Teens Do Porn
+-   Oye Loca
 -   POV Life
+-   Rub A Teen
+-   Self Desire
+-   She's New
+-   Solo Interviews
+-   StepSiblings
+-   Team Skeet Extras
+-   Teen Curves
+-   TeenJoi
+-   Teen Pies
+-   Teens Do Porn
+-   Teens Love Anal
+-   Teens Love Money
+-   Teeny Black
 -   The Real Workout
 -   This Girl Sucks
--   Teens Love Money
--   Oye Loca
 -   Titty Attack
--   Teeny Black
--   Lust HD
--   Rub A Teen
--   Her Freshman Year
--   Self Desire
--   Solo Interviews
--   Team Skeet Extras
--   Dyked
--   Badmilfs
--   Gingerpatch
--   BraceFaced
--   TeenJoi
--   StepSiblings
 #### - Black Valley Girls *Scene ID Search only
 #### - Sis Loves Me *Scene ID Search only
 #### - TeenFidelity *Title Search *Date/Actor Search
@@ -271,17 +270,17 @@
 #### - Vixen *Title Search *Date/Actor Search
 #### - X-Art *Title Search
 #### - Mofos Network *Title Search *Actor Search (adding Date will help match either)
- -  Mofos
- -  Share My BF
  -  Don't Break Me
  -  I Know That Girl
- -  Let's Try Anal
- -  Pervs On Patrol
- -  Stranded Teens
- -  Mofos B Sides
- -  She's A Freak
- -  Public Pickups
  -  Latina Sextapes
+ -  Let's Try Anal
+ -  Mofos
+ -  Mofos B Sides
+ -  Pervs On Patrol
+ -  Public Pickups
+ -  Share My BF
+ -  She's A Freak
+ -  Stranded Teens
 #### - Babes Network *Title Search *Actor Search (adding Date will help match either)
  -  Babes
  -  Babes Unleashed
@@ -312,39 +311,39 @@
  -  #Fake Hostel
 #### - Full Porn Network *Title Search *Actor Search (adding Date will help match either)
  -  Analized
- -  James Deen
- -  Twisted Visual
- -  Only Prince
  -  Bad Daddy POV
- -  POV Perverts
- -  Pervert Gallery
  -  DTF Sluts
+ -  James Deen
+ -  Only Prince
+ -  Pervert Gallery
+ -  POV Perverts
+ -  Twisted Visual
 #### - Xempire *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  Hardx
  -  Darkx
- -  Lesbianx
  -  Eroticax
+ -  Hardx
+ -  Lesbianx
 #### - Blowpass *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  Throated
- -  MommyBlowsBest
- -  OnlyTeenBlowjobs
  -  1000 Facials
  -  ImmoralLive
+ -  MommyBlowsBest
+ -  OnlyTeenBlowjobs
+ -  Throated
 #### - FantasyMassage *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  FantasyMassage
  -  AllGirlMassage
+ -  FantasyMassage
+ -  MassageParlor
+ -  MilkingTable
  -  NuruMassage
  -  SoapyMassage
- -  MilkingTable
- -  MassageParlor
  -  TrickySpa
 #### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  CherryPop
- -  SweetSinner
+ -  DoghouseDigital
+ -  LesbianOlderYounger
  -  RealityJunkies
  -  SweetheartVideo
- -  LesbianOlderYounger
- -  DoghouseDigital
+ -  SweetSinner
 #### - 21Sextury *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  AnalTeenAngels
  -  DeepthroatFrenzy
@@ -354,34 +353,34 @@
  -  LezCuties
  -  PixandVideo
 #### - 21Sextreme *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  LustyGrandmas
+ -  DominatedGirls
  -  GrandpasFuckTeens
+ -  LustyGrandmas
  -  TeachMeFisting
  -  Zoliboy
- -  DominatedGirls
 #### - 21Naturals *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  21Naturals
  -  21FootArt
  -  21EroticAnal
 #### - Girlsway *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  MommysGirl
- -  WebYoung
  -  GirlsTryAnal
- -  SextapeLesbians
  -  GirlswayOriginals
+ -  MommysGirl
+ -  SextapeLesbians
+ -  WebYoung
 #### - FameDigital *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  DevilsFilm
  -  PeterNorth
  -  RoccoSiffredi
  -  TeraPatrick
 #### - OpenlifeNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  SunnyLeone
- -  LaneSisters
- -  DylanRyder
  -  AbbeyBrooks
  -  AshleyFires
  -  DevonLee
+ -  DylanRyder
  -  HannaHilton
+ -  LaneSisters
+ -  SunnyLeone
 #### - PureTaboo *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - GirlfriendsFilms *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - BurningAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
@@ -390,55 +389,54 @@
 #### - JulesJordan network - *Title Search/Actress
  -  JulesJordan
  -  ManuelFerarra
- -  TheAssFactory
  -  SpermSwallowers
+ -  TheAssFactory
 #### - DDFNetwork - *Title Search/Actress
- -  DDF Hardcore
- -  DDF Busty
- -  DDF Xtreme
- -  Hands on Hardcore
- -  House of Taboo
- -  Euro Girls on Girls
  -  1By-Day
+ -  Cherry Jul
+ -  DDF Busty
+ -  DDF Hardcore
  -  DDF Network VR
+ -  DDF Xtreme
+ -  Euro Girls on Girls
  -  Euro Teen Erotica
+ -  Eve Angel Official
+ -  Hairy Twatter
+ -  Hands on Hardcore
  -  Hot Legs & Feet
+ -  House of Taboo
  -  Only Blowjob
  -  Sandy's Fantasies
- -  Cherry Jul
- -  Eve Angel Official
  -  Sex Video Casting
- -  Hairy Twatter
 #### - Dogfart - *Title Search/Actress
+ -  BarbCummings
+ -  BlackMeatWhiteFeet
  -  BlacksOnBlondes
- -  InterracialBlowbang
+ -  BlacksOnBoys
+ -  BlacksOnCougars
+ -  CandyMonroe
  -  CuckoldSessions
+ -  CumBang
+ -  DogfarBehindTheScenes
  -  GloryHole
+ -  Gloryhole-Initiations
+ -  GloryholesAndHandjobs
  -  InterracialBlowbang
  -  InterracialPickups
- -  BlacksOnCougars
- -  WeFuckBlackGirls
- -  WatchingMyMomGoBlack
- -  CumBang
- -  WatchingMyDaughterGoBlack
- -  ZebraGirls
- -  Gloryhole-Initiations
- -  DogfarBehindTheScenes
- -  BlackMeatWhiteFeet
- -  SpringThomas
  -  KatieThomas
  -  RuthBlackwell
- -  CandyMonroe
- -  WifeWriting
- -  BarbCummings
+ -  SpringThomas
  -  TheMinion
- -  BlacksOnBoys
- -  GloryholesAndHandjobs
+ -  WatchingMyDaughterGoBlack
+ -  WatchingMyMomGoBlack
+ -  WeFuckBlackGirls
+ -  WifeWriting
+ -  ZebraGirls
 #### - PerfectGonzo Network *Actor Search
- -  PerfectGonzo
  -  AllInternal
  -  AssTraffic
  -  CumForCover
+ -  PerfectGonzo
  -  PrimeCups
  -  PurePOV
  -  SpermSwap
@@ -463,88 +461,88 @@
 
 #### - Joymii *Title Search *Actor search
 #### - PornPros Network *No Search available, exact URL match only
-  - RealExGirlfriends
   - 18YearsOld
-  - MassageCreep
-  - DeepThroatLove
-  - PornPros
-  - TeenBFF
-  - ShadyPi
-  - CrueltyParty
-  - Disgraced18
-  - MilfHumiliation
-  - CumshotSurprise
   - 40ozBounce
-  - JurassicCock
-  - FreaksOfCock
+  - CockCompetition
+  - CrueltyParty
+  - CumDisgrace
+  - CumshotSurprise
+  - DeepThroatLove
+  - Disgraced18
   - EuroHumpers
   - FreaksOfBoobs
-  - CumDisgrace
-  - CockCompetition
+  - FreaksOfCock
+  - JurassicCock
+  - MassageCreep
+  - MilfHumiliation
   - PimpParade
+  - PornPros
+  - RealExGirlfriends
+  - ShadyPi
   - SquirtDisgrace
+  - TeenBFF
 #### - Other PornPros sites *No Search available, exact URL match only
-  - POVD
-  - Tiny4k
+  - CastingCouch-X
   - Cum4K
   - Exotic4k
-  - PureMature
-  - MyVeryFirstTime
+  - FantasyHD
   - Holed
   - Lubed
-  - Passion-HD
-  - FantasyHD
+  - MyVeryFirstTime
   - NannySpy
-  - CastingCouch-X
+  - Passion-HD
+  - POVD
+  - PureMature
   - SpyFam
+  - Tiny4k
 #### - Kink.com network *Title Search *Actor Search *Partial Title or Actor + Shoot ID
+  - 30MinutesofTorment
   - BoundGangBangs
+  - BoundGods
+  - BoundinPublic
   - BrutalSessions
+  - ButtMachineBoys
   - DeviceBondage
+  - DivineBitches
+  - Electrosluts
+  - EverythingButt
   - FamiliesTied
+  - FootWorship
+  - FuckingMachines
   - HardcoreGangbang
   - Hogtied
   - KinkFeatures
   - KinkUniversity
+  - MenInPain
+  - MenOnEdge
+  - NakedKombat
   - PublicDisgrace
   - SadisticRope
   - SexAndSubmission
   - TheTrainingOfO
   - TheUpperFloor
-  - WaterBondage
-  - EverythingButt
-  - FootWorship
-  - FuckingMachines
   - TSPussyHunters
   - TSSeduction
   - UltimateSurrender
-  - 30MinutesofTorment
-  - BoundGods
-  - BoundinPublic
-  - ButtMachineBoys
-  - MenOnEdge
-  - NakedKombat
-  - DivineBitches
-  - Electrosluts
-  - MenInPain
+  - WaterBondage
   - WhippedAss
   - WiredPussy
 #### - Nubiles.net *Shoot ID (NubilesNet - id) *Date search
 #### - Nubiles-porn.com Network *Shoot ID (Nubilesporn - id) *Date search
-  - Nubiles Porn
-  - Step Siblings Caught
-  - Moms Teach Sex  
   - Bad Teens Punished
-  - Princess Cum
-  - Nubiles Unscripted
-  - Nubiles Casting
-  - Petite Hd Porn
-  - Driver XXX
-  - Petite Ballerinas Fucked
-  - Teacher Fucks Teens
   - Bountyhunter Porn
   - Daddy's Lil Angel
+  - Driver XXX
+  - Moms Teach Sex  
   - My Family Pies
+  - Nubiles Casting
+  - Nubiles Porn
+  - Nubiles Unscripted
+  - Petite Ballerinas Fucked
+  - Petite Hd Porn
+  - Princess Cum
+  - Step Siblings Caught
+  - Teacher Fucks Teens
 #### - Nubilesfilms *shoot ID (Nubilesfilms - id) *Date search
 #### - Bratty Sis *shoot ID (BrattySis - id) *Date search
 #### - Anilos *shoot ID (Anilos - id) *Date search
@@ -552,35 +550,35 @@
 #### - NF Busty *shoot ID (NFBusty - id) *Date search
 #### - That Sitcom Show *shoot ID (ThatSitcomShow - id) *Date search
 #### - BellaPass *Title Search
-  - Bryci
-  - KatieBanks
-  - AlexisMonroe
-  - CaliCarter
-  - TaliaShepard
-  - JanaFox
-  - MonroeLee
   - AleahJasmine
-  - CeceSeptember
-  - HunterLeigh
+  - AlexisMonroe
   - AvaDawn
-  - BellaNextDoor
-  - JoePerv
-  - HD19
   - BellaHD
+  - BellaNextDoor
+  - Bryci
+  - CaliCarter
+  - CeceSeptember
+  - HD19
+  - HunterLeigh
+  - JanaFox
+  - JoePerv
+  - KatieBanks
+  - MonroeLee
+  - TaliaShepard
 #### - Amateur Allure *Title Search *Actor Search
 #### - Swallow Salon *Title Search *Actor Search
 #### - Manyvids (Manyvids - id)
 #### - Spizoo *Title Search *Actor Search
   - FirstClassPOV
   - IntimateLesbians
-  - TheStripperExperience
-  - PornGoesPro
   - JessicaJaymesXXX
+  - PornGoesPro
   - PornstarTease
   - RawAttack
+  - TheStripperExperience
 #### - DigitalPlayground *Title Search *Actor Search
 #### - NewSensations *Actress Search* *DVD search* (exact spellings)
 #### - FinishesTheJob *Title Search* *Actor Search*
   - ManoJob
-  - TheDickSuckers
   - MrPOV
+  - TheDickSuckers
