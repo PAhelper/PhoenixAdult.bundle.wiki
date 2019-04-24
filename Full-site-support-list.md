@@ -1,6 +1,40 @@
 # All supported networks and sites
 ## Includes the functioning search methods as well
 
+#### - 21Naturals *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  21Naturals
+ -  21FootArt
+ -  21EroticAnal
+#### - 21Sextreme *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  DominatedGirls
+ -  GrandpasFuckTeens
+ -  LustyGrandmas
+ -  TeachMeFisting
+ -  Zoliboy
+#### - 21Sextury *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  AnalTeenAngels
+ -  DeepthroatFrenzy
+ -  DPFanatics
+ -  FootsieBabes
+ -  Gapeland
+ -  LezCuties
+ -  PixandVideo
+#### - AllHerLuv *Title Search *Actor Search
+#### - Amateur Allure *Title Search *Actor Search
+#### - Anilos *shoot ID (Anilos - id) *Date search
+#### - Babes Network *Title Search *Actor Search (adding Date will help match either)
+ -  Babes
+ -  Babes Unleashed
+ -  Black is Better
+ -  Elegant Anal
+ -  Office Obsession
+ -  Stepmom Lessons
+#### - BaDoinkVR Network *Actor search, *Title Search (exact spelling)(e.g. Search for "BadoinkVR **actress name**" to choose from all scenes from actress OR .../**scene_title**-#####/ => Search for "BadoinkVR **Scene Title**" in the agent to match specific scene
+ -  BaDoinkVR
+ -  18VR
+ -  BabeVR
+ -  KinkVR
+ -  VRCosplayX
 #### - Bang Bros Network *Title Search *Date/Actor Search
 -   Ass Parade
 -   AvaSpice
@@ -54,8 +88,31 @@
 -   Street Ranger
 -   Tugjobs
 -   Working Latinas
+#### - BellaPass *Title Search
+  - AleahJasmine
+  - AlexisMonroe
+  - AvaDawn
+  - BellaHD
+  - BellaNextDoor
+  - Bryci
+  - CaliCarter
+  - CeceSeptember
+  - HD19
+  - HunterLeigh
+  - JanaFox
+  - JoePerv
+  - KatieBanks
+  - MonroeLee
+  - TaliaShepard
 #### - Blacked *Title Search *Date/Actor Search
 #### - BlackedRaw *Title Search *Date/Actor Search
+#### - Black Valley Girls *Scene ID Search only
+#### - Blowpass *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  1000 Facials
+ -  ImmoralLive
+ -  MommyBlowsBest
+ -  OnlyTeenBlowjobs
+ -  Throated
 #### - Brazzers Network *Title Search
 -   Asses In Public
 -   Baby Got Boobs
@@ -84,8 +141,166 @@
 -   Teens Like It Big
 -   Teens Like It Black
 -   ZZ Series
+#### - Bratty Sis *shoot ID (BrattySis - id) *Date search
+#### - BurningAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - CzechVR *Actor Search (exact spelling)
+ - CzechVR
+ - CzechVR Casting
+ - CzechVR Fetish
+#### - DDFNetwork - *Title Search/Actress
+ -  1By-Day
+ -  Cherry Jul
+ -  DDF Busty
+ -  DDF Hardcore
+ -  DDF Network VR
+ -  DDF Xtreme
+ -  Euro Girls on Girls
+ -  Euro Teen Erotica
+ -  Eve Angel Official
+ -  Hairy Twatter
+ -  Hands on Hardcore
+ -  Hot Legs & Feet
+ -  House of Taboo
+ -  Only Blowjob
+ -  Sandy's Fantasies
+ -  Sex Video Casting
+#### - DigitalPlayground *Title Search *Actor Search
+#### - Dogfart - *Title Search/Actress
+ -  BarbCummings
+ -  BlackMeatWhiteFeet
+ -  BlacksOnBlondes
+ -  BlacksOnBoys
+ -  BlacksOnCougars
+ -  CandyMonroe
+ -  CuckoldSessions
+ -  CumBang
+ -  DogfarBehindTheScenes
+ -  GloryHole
+ -  Gloryhole-Initiations
+ -  GloryholesAndHandjobs
+ -  InterracialBlowbang
+ -  InterracialPickups
+ -  KatieThomas
+ -  RuthBlackwell
+ -  SpringThomas
+ -  TheMinion
+ -  WatchingMyDaughterGoBlack
+ -  WatchingMyMomGoBlack
+ -  WeFuckBlackGirls
+ -  WifeWriting
+ -  ZebraGirls
+#### - Dorcel Club *Title Search
+#### - EvilAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - FakeHub *Title Search
+ -  FakeTaxi
+ -  Fakehub Originals
+ -  Public Agent
+ -  Fake Agent
+ -  Female Agent
+ -  Fake Hospital
+ -  Fake Agent UK
+ -  Fake Cop
+ -  #Fake Driving School
+ -  #Fake Hostel
+#### - FameDigital *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  DevilsFilm
+ -  PeterNorth
+ -  RoccoSiffredi
+ -  TeraPatrick
+#### - FamilyStrokes *url Match *Unofficial Scene Title match
+#### - FantasyMassage *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  AllGirlMassage
+ -  FantasyMassage
+ -  MassageParlor
+ -  MilkingTable
+ -  NuruMassage
+ -  SoapyMassage
+ -  TrickySpa
+#### - FinishesTheJob *Title Search *Actor Search
+  - ManoJob
+  - MrPOV
+  - TheDickSuckers
+#### - First Anal Quest *Title Search *Actor Search
+#### - Full Porn Network *Title Search *Actor Search (adding Date will help match either)
+ -  Analized
+ -  Bad Daddy POV
+ -  DTF Sluts
+ -  James Deen
+ -  Only Prince
+ -  Pervert Gallery
+ -  POV Perverts
+ -  Twisted Visual
+#### - GirlfriendsFilms *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - Girlsway *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  GirlsTryAnal
+ -  GirlswayOriginals
+ -  MommysGirl
+ -  SextapeLesbians
+ -  WebYoung
+#### - Gloryhole Secrets *Title Search (Title includes actress first name)
+#### - Hot Crazy Mess *shoot ID (HotCrazyMess - id) *Date search
+#### - Joymii *Title Search *Actor search
+#### - JulesJordan network - *Title Search/Actress
+ -  JulesJordan
+ -  ManuelFerarra
+ -  SpermSwallowers
+ -  TheAssFactory
 #### - Kelly Madison *Title Search *Date/Actor Search
+#### - Kink.com network *Title Search *Actor Search *Partial Title or Actor + Shoot ID
+  - 30MinutesofTorment
+  - BoundGangBangs
+  - BoundGods
+  - BoundinPublic
+  - BrutalSessions
+  - ButtMachineBoys
+  - DeviceBondage
+  - DivineBitches
+  - Electrosluts
+  - EverythingButt
+  - FamiliesTied
+  - FootWorship
+  - FuckingMachines
+  - HardcoreGangbang
+  - Hogtied
+  - KinkFeatures
+  - KinkUniversity
+  - MenInPain
+  - MenOnEdge
+  - NakedKombat
+  - PublicDisgrace
+  - SadisticRope
+  - SexAndSubmission
+  - TheTrainingOfO
+  - TheUpperFloor
+  - TSPussyHunters
+  - TSSeduction
+  - UltimateSurrender
+  - WaterBondage
+  - WhippedAss
+  - WiredPussy
 #### - LegalPorno *Title Search
+#### - Manyvids (Manyvids - id)
+#### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  CherryPop
+ -  DoghouseDigital
+ -  LesbianOlderYounger
+ -  RealityJunkies
+ -  SweetheartVideo
+ -  SweetSinner
+#### - MissaX *Title Search *Actor Search
+#### - Mofos Network *Title Search *Actor Search (adding Date will help match either)
+ -  Don't Break Me
+ -  I Know That Girl
+ -  Latina Sextapes
+ -  Let's Try Anal
+ -  Mofos
+ -  Mofos B Sides
+ -  Pervs On Patrol
+ -  Public Pickups
+ -  Share My BF
+ -  She's A Freak
+ -  Stranded Teens
+#### - Mylf Network *URL Match
 #### - Naughty America Network *Date/Actor Search
 -   2 Chicks Same Time
 -   American Daydreams
@@ -142,6 +357,43 @@
 -   Tonights Girlfriend Class
 -   Watch Your Wife
 -   Wives on Vacation
+#### - NewSensations *Actress Search *DVD search (exact spellings)
+#### - NF Busty *shoot ID (NFBusty - id) *Date search
+#### - Nubiles.net *Shoot ID (NubilesNet - id) *Date search
+#### - Nubiles-porn.com Network *Shoot ID (Nubilesporn - id) *Date search
+  - Bad Teens Punished
+  - Bountyhunter Porn
+  - Daddy's Lil Angel
+  - Driver XXX
+  - Moms Teach Sex  
+  - My Family Pies
+  - Nubiles Casting
+  - Nubiles Porn
+  - Nubiles Unscripted
+  - Petite Ballerinas Fucked
+  - Petite Hd Porn
+  - Princess Cum
+  - Step Siblings Caught
+  - Teacher Fucks Teens
+#### - Nubilesfilms *shoot ID (Nubilesfilms - id) *Date search
+#### - OpenlifeNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+ -  AbbeyBrooks
+ -  AshleyFires
+ -  DevonLee
+ -  DylanRyder
+ -  HannaHilton
+ -  LaneSisters
+ -  SunnyLeone
+#### - PerfectGonzo Network *Actor Search
+ -  AllInternal
+ -  AssTraffic
+ -  CumForCover
+ -  PerfectGonzo
+ -  PrimeCups
+ -  PurePOV
+ -  SpermSwap
+ -  TamedTeens
+#### - PervMom *URL match only (e.g. /61/nuts-about-my-stepmom/aaliyah-love/part-1)
 #### - Porndoe Premium Network *Title Search *Date/Actor Search
 -   A Girl Knows
 -   Badtime Stories
@@ -188,6 +440,43 @@
 -   XXX Omas
 -   XXXShades
 #### - PornFidelity *Title Search *Date/Actor Search
+#### - PornPros Network *No Search available, exact URL match only
+  - 18YearsOld
+  - 40ozBounce
+  - CockCompetition
+  - CrueltyParty
+  - CumDisgrace
+  - CumshotSurprise
+  - DeepThroatLove
+  - Disgraced18
+  - EuroHumpers
+  - FreaksOfBoobs
+  - FreaksOfCock
+  - JurassicCock
+  - MassageCreep
+  - MilfHumiliation
+  - PimpParade
+  - PornPros
+  - RealExGirlfriends
+  - ShadyPi
+  - SquirtDisgrace
+  - TeenBFF
+#### - Other PornPros sites *No Search available, exact URL match only
+  - CastingCouch-X
+  - Cum4K
+  - Exotic4k
+  - FantasyHD
+  - Holed
+  - Lubed
+  - MyVeryFirstTime
+  - NannySpy
+  - Passion-HD
+  - POVD
+  - PureMature
+  - SpyFam
+  - Tiny4k
+#### - PrettyDirty *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - PureTaboo *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - Reality Kings Network *Title Search
 -   40 Inch Plus
 -   8th Street Latinas
@@ -234,6 +523,21 @@
 -   VIP Crew
 -   We Live Together
 -   Wives in Pantyhose
+#### - SexyHub *Title Search
+#### - Screwbox *Title Search *Actor Search
+#### - SexArt *Title Search *Actor Search
+#### - SexBabesVR *No Search available, exact URL match only (e.g. [https://sexbabesvr.com/virtualreality/scene/id/**225-welcum_sexy_architect**/](https://linkthe.net/?https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/) => Search for "SexBVR **225-welcum_sexy_architect**" in the agent to match)
+#### - Sis Loves Me *Scene ID Search only
+#### - Spizoo *Title Search *Actor Search
+  - FirstClassPOV
+  - IntimateLesbians
+  - JessicaJaymesXXX
+  - PornGoesPro
+  - PornstarTease
+  - RawAttack
+  - TheStripperExperience
+#### - Swallowed / TrueAnal / Nymphos *Title Search (Title includes actress first name)
+#### - Swallow Salon *Title Search *Actor Search
 #### - TeamSkeet Network *Title Search *Date/Actor Search
 -   Badmilfs
 -   BraceFaced
@@ -263,322 +567,27 @@
 -   The Real Workout
 -   This Girl Sucks
 -   Titty Attack
-#### - Black Valley Girls *Scene ID Search only
-#### - Sis Loves Me *Scene ID Search only
 #### - TeenFidelity *Title Search *Date/Actor Search
+#### - That Sitcom Show *shoot ID (ThatSitcomShow - id) *Date search
+#### - TrenchcoatX *Title Search *Actor Search
 #### - Tushy *Title Search *Date/Actor Search
+#### - VRBangers *Title Search
+#### - VirtualRealPorn *Title Search (exact spelling)
+#### - VirtualTaboo *Title Search (true search, partial name allowed)
 #### - Vixen *Title Search *Date/Actor Search
+#### - Wankz Network *Title Search *Actor search
+#### - WankzVR Network *Title Search *Actor search
+  - WankzVR
+  - MilfVR
 #### - X-Art *Title Search
-#### - Mofos Network *Title Search *Actor Search (adding Date will help match either)
- -  Don't Break Me
- -  I Know That Girl
- -  Latina Sextapes
- -  Let's Try Anal
- -  Mofos
- -  Mofos B Sides
- -  Pervs On Patrol
- -  Public Pickups
- -  Share My BF
- -  She's A Freak
- -  Stranded Teens
-#### - Babes Network *Title Search *Actor Search (adding Date will help match either)
- -  Babes
- -  Babes Unleashed
- -  Black is Better
- -  Elegant Anal
- -  Office Obsession
- -  Stepmom Lessons
-#### - Gloryhole Secrets *Title Search (Title includes actress first name)
-#### - New Sensations
-#### - Swallowed / TrueAnal / Nymphos *Title Search (Title includes actress first name)
-#### - SexyHub *Title Search
  -  Dane Jones
  -  Fitness Rooms
  -  Girlfriends
  -  Lesbea
  -  Massage Rooms
  -  MomXXX
-#### - FakeHub *Title Search
- -  FakeTaxi
- -  Fakehub Originals
- -  Public Agent
- -  Fake Agent
- -  Female Agent
- -  Fake Hospital
- -  Fake Agent UK
- -  Fake Cop
- -  #Fake Driving School
- -  #Fake Hostel
-#### - Full Porn Network *Title Search *Actor Search (adding Date will help match either)
- -  Analized
- -  Bad Daddy POV
- -  DTF Sluts
- -  James Deen
- -  Only Prince
- -  Pervert Gallery
- -  POV Perverts
- -  Twisted Visual
 #### - Xempire *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  Darkx
  -  Eroticax
  -  Hardx
  -  Lesbianx
-#### - Blowpass *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  1000 Facials
- -  ImmoralLive
- -  MommyBlowsBest
- -  OnlyTeenBlowjobs
- -  Throated
-#### - FantasyMassage *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  AllGirlMassage
- -  FantasyMassage
- -  MassageParlor
- -  MilkingTable
- -  NuruMassage
- -  SoapyMassage
- -  TrickySpa
-#### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  CherryPop
- -  DoghouseDigital
- -  LesbianOlderYounger
- -  RealityJunkies
- -  SweetheartVideo
- -  SweetSinner
-#### - 21Sextury *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  AnalTeenAngels
- -  DeepthroatFrenzy
- -  DPFanatics
- -  FootsieBabes
- -  Gapeland
- -  LezCuties
- -  PixandVideo
-#### - 21Sextreme *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  DominatedGirls
- -  GrandpasFuckTeens
- -  LustyGrandmas
- -  TeachMeFisting
- -  Zoliboy
-#### - 21Naturals *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  21Naturals
- -  21FootArt
- -  21EroticAnal
-#### - Girlsway *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  GirlsTryAnal
- -  GirlswayOriginals
- -  MommysGirl
- -  SextapeLesbians
- -  WebYoung
-#### - FameDigital *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  DevilsFilm
- -  PeterNorth
- -  RoccoSiffredi
- -  TeraPatrick
-#### - OpenlifeNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
- -  AbbeyBrooks
- -  AshleyFires
- -  DevonLee
- -  DylanRyder
- -  HannaHilton
- -  LaneSisters
- -  SunnyLeone
-#### - PureTaboo *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
-#### - GirlfriendsFilms *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
-#### - BurningAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
-#### - EvilAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
-#### - PrettyDirty *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
-#### - JulesJordan network - *Title Search/Actress
- -  JulesJordan
- -  ManuelFerarra
- -  SpermSwallowers
- -  TheAssFactory
-#### - DDFNetwork - *Title Search/Actress
- -  1By-Day
- -  Cherry Jul
- -  DDF Busty
- -  DDF Hardcore
- -  DDF Network VR
- -  DDF Xtreme
- -  Euro Girls on Girls
- -  Euro Teen Erotica
- -  Eve Angel Official
- -  Hairy Twatter
- -  Hands on Hardcore
- -  Hot Legs & Feet
- -  House of Taboo
- -  Only Blowjob
- -  Sandy's Fantasies
- -  Sex Video Casting
-#### - Dogfart - *Title Search/Actress
- -  BarbCummings
- -  BlackMeatWhiteFeet
- -  BlacksOnBlondes
- -  BlacksOnBoys
- -  BlacksOnCougars
- -  CandyMonroe
- -  CuckoldSessions
- -  CumBang
- -  DogfarBehindTheScenes
- -  GloryHole
- -  Gloryhole-Initiations
- -  GloryholesAndHandjobs
- -  InterracialBlowbang
- -  InterracialPickups
- -  KatieThomas
- -  RuthBlackwell
- -  SpringThomas
- -  TheMinion
- -  WatchingMyDaughterGoBlack
- -  WatchingMyMomGoBlack
- -  WeFuckBlackGirls
- -  WifeWriting
- -  ZebraGirls
-#### - PerfectGonzo Network *Actor Search
- -  AllInternal
- -  AssTraffic
- -  CumForCover
- -  PerfectGonzo
- -  PrimeCups
- -  PurePOV
- -  SpermSwap
- -  TamedTeens
-#### - BaDoinkVR Network *Actor search*, *Title Search* (exact spelling)(e.g. Search for "BadoinkVR **actress name**" to choose from all scenes from actress OR .../**scene_title**-#####/ => Search for "BadoinkVR **Scene Title**" in the agent to match specific scene
- -  BaDoinkVR
- -  18VR
- -  BabeVR
- -  KinkVR
- -  VRCosplayX
-#### - CzechVR *Actor Search* (exact spelling)
- - CzechVR
- - CzechVR Casting
- - CzechVR Fetish
-#### - VirtualRealPorn *Title Search* (exact spelling)
-#### - VirtualTaboo *Title Search* (true search, partial name allowed)
-#### - VRBangers *Title Search
-#### - SexBabesVR *No Search available, exact URL match only* (e.g. [https://sexbabesvr.com/virtualreality/scene/id/**225-welcum_sexy_architect**/](https://linkthe.net/?https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/) => Search for "SexBVR **225-welcum_sexy_architect**" in the agent to match)
-#### - WankzVR Network *Title Search *Actor search
-  - WankzVR
-  - MilfVR
-
-#### - Joymii *Title Search *Actor search
-#### - PornPros Network *No Search available, exact URL match only
-  - 18YearsOld
-  - 40ozBounce
-  - CockCompetition
-  - CrueltyParty
-  - CumDisgrace
-  - CumshotSurprise
-  - DeepThroatLove
-  - Disgraced18
-  - EuroHumpers
-  - FreaksOfBoobs
-  - FreaksOfCock
-  - JurassicCock
-  - MassageCreep
-  - MilfHumiliation
-  - PimpParade
-  - PornPros
-  - RealExGirlfriends
-  - ShadyPi
-  - SquirtDisgrace
-  - TeenBFF
-#### - Other PornPros sites *No Search available, exact URL match only
-  - CastingCouch-X
-  - Cum4K
-  - Exotic4k
-  - FantasyHD
-  - Holed
-  - Lubed
-  - MyVeryFirstTime
-  - NannySpy
-  - Passion-HD
-  - POVD
-  - PureMature
-  - SpyFam
-  - Tiny4k
-#### - Kink.com network *Title Search *Actor Search *Partial Title or Actor + Shoot ID
-  - 30MinutesofTorment
-  - BoundGangBangs
-  - BoundGods
-  - BoundinPublic
-  - BrutalSessions
-  - ButtMachineBoys
-  - DeviceBondage
-  - DivineBitches
-  - Electrosluts
-  - EverythingButt
-  - FamiliesTied
-  - FootWorship
-  - FuckingMachines
-  - HardcoreGangbang
-  - Hogtied
-  - KinkFeatures
-  - KinkUniversity
-  - MenInPain
-  - MenOnEdge
-  - NakedKombat
-  - PublicDisgrace
-  - SadisticRope
-  - SexAndSubmission
-  - TheTrainingOfO
-  - TheUpperFloor
-  - TSPussyHunters
-  - TSSeduction
-  - UltimateSurrender
-  - WaterBondage
-  - WhippedAss
-  - WiredPussy
-#### - Nubiles.net *Shoot ID (NubilesNet - id) *Date search
-#### - Nubiles-porn.com Network *Shoot ID (Nubilesporn - id) *Date search
-  - Bad Teens Punished
-  - Bountyhunter Porn
-  - Daddy's Lil Angel
-  - Driver XXX
-  - Moms Teach Sex  
-  - My Family Pies
-  - Nubiles Casting
-  - Nubiles Porn
-  - Nubiles Unscripted
-  - Petite Ballerinas Fucked
-  - Petite Hd Porn
-  - Princess Cum
-  - Step Siblings Caught
-  - Teacher Fucks Teens
-#### - Nubilesfilms *shoot ID (Nubilesfilms - id) *Date search
-#### - Bratty Sis *shoot ID (BrattySis - id) *Date search
-#### - Anilos *shoot ID (Anilos - id) *Date search
-#### - Hot Crazy Mess *shoot ID (HotCrazyMess - id) *Date search
-#### - NF Busty *shoot ID (NFBusty - id) *Date search
-#### - That Sitcom Show *shoot ID (ThatSitcomShow - id) *Date search
-#### - BellaPass *Title Search
-  - AleahJasmine
-  - AlexisMonroe
-  - AvaDawn
-  - BellaHD
-  - BellaNextDoor
-  - Bryci
-  - CaliCarter
-  - CeceSeptember
-  - HD19
-  - HunterLeigh
-  - JanaFox
-  - JoePerv
-  - KatieBanks
-  - MonroeLee
-  - TaliaShepard
-#### - Amateur Allure *Title Search *Actor Search
-#### - Swallow Salon *Title Search *Actor Search
-#### - Manyvids (Manyvids - id)
-#### - Spizoo *Title Search *Actor Search
-  - FirstClassPOV
-  - IntimateLesbians
-  - JessicaJaymesXXX
-  - PornGoesPro
-  - PornstarTease
-  - RawAttack
-  - TheStripperExperience
-#### - DigitalPlayground *Title Search *Actor Search
-#### - NewSensations *Actress Search* *DVD search* (exact spellings)
-#### - FinishesTheJob *Title Search* *Actor Search*
-  - ManoJob
-  - MrPOV
-  - TheDickSuckers
