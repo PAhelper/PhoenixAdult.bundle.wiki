@@ -13,6 +13,7 @@
  -  Zoliboy
 #### - 21Sextury *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  AnalTeenAngels
+ -  ButtPlays
  -  DeepthroatFrenzy
  -  DPFanatics
  -  FootsieBabes
@@ -126,6 +127,7 @@
 -   Busty Z
 -   Butts and Blacks
 -   CFNM Clothed Female Male Nude
+-   Day With A Porn Star
 -   Dirty Masseur
 -   Doctor Adventures
 -   Exxtra
@@ -164,6 +166,7 @@
  -  Only Blowjob
  -  Sandy's Fantasies
  -  Sex Video Casting
+#### - Deeper *Title Search *Date/Actor Search
 #### - DigitalPlayground *Title Search *Actor Search
 #### - Dogfart - *Title Search/Actress
  -  BarbCummings
@@ -190,6 +193,7 @@
  -  WifeWriting
  -  ZebraGirls
 #### - Dorcel Club *Title Search
+#### - Dorcel Vision
 #### - EvilAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - FakeHub *Title Search
  -  FakeTaxi
@@ -216,6 +220,7 @@
  -  NuruMassage
  -  SoapyMassage
  -  TrickySpa
+#### - FemdomEmpire *Title Search *Actor Search (adding Date will help match either)
 #### - FinishesTheJob *Title Search *Actor Search
   - ManoJob
   - MrPOV
@@ -238,6 +243,7 @@
  -  SextapeLesbians
  -  WebYoung
 #### - Gloryhole Secrets *Title Search (Title includes actress first name)
+#### - Hegre *Title Search
 #### - Hot Crazy Mess *shoot ID (HotCrazyMess - id) *Date search
 #### - Joymii *Title Search *Actor search
 #### - JulesJordan network - *Title Search/Actress
@@ -253,6 +259,7 @@
   - BoundinPublic
   - BrutalSessions
   - ButtMachineBoys
+  - ChantasBitches
   - DeviceBondage
   - DivineBitches
   - Electrosluts
@@ -355,6 +362,7 @@
 -   Teens Love Cream
 -   The Passenger
 -   Tonights Girlfriend Class
+-   Watch Your Mom
 -   Watch Your Wife
 -   Wives on Vacation
 #### - NewSensations *Actress Search *DVD search (exact spellings)
@@ -571,6 +579,7 @@
 #### - That Sitcom Show *shoot ID (ThatSitcomShow - id) *Date search
 #### - TrenchcoatX *Title Search *Actor Search
 #### - Tushy *Title Search *Date/Actor Search
+#### - TushyRaw
 #### - VRBangers *Title Search
 #### - VirtualRealPorn *Title Search (exact spelling)
 #### - VirtualTaboo *Title Search (true search, partial name allowed)
