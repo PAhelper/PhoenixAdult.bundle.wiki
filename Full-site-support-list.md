@@ -484,6 +484,19 @@
   - SpyFam
   - Tiny4k
 #### - PrettyDirty *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - Private
+  - Anal Introductions
+  - Blacks on Sluts
+  - I confess Files
+  - Mission Ass Possible
+  - Private
+  - Private Fetish
+  - Private MILFs
+  - Private Stars
+  - Russian Fake Agent
+  - Russian Teen Ass
+  - Sex on the beach
+  - Tight and Teen
 #### - PureTaboo *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - Reality Kings Network *Title Search
 -   40 Inch Plus
@@ -580,6 +593,11 @@
 #### - TrenchcoatX *Title Search *Actor Search
 #### - Tushy *Title Search *Date/Actor Search
 #### - TushyRaw
+#### - Twistys
+-   Mom Knows Best
+-   Twistys
+-   Twistys Hard
+-   When Girls Play
 #### - VRBangers *Title Search
 #### - VirtualRealPorn *Title Search (exact spelling)
 #### - VirtualTaboo *Title Search (true search, partial name allowed)
