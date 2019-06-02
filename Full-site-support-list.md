@@ -220,7 +220,7 @@
  -  NuruMassage
  -  SoapyMassage
  -  TrickySpa
-#### - FemdomEmpire / Feminized*Title Search *Actor Search (adding Date will help match either)
+#### - FemdomEmpire / Feminized *Title Search *Actor Search (adding Date will help match either)
 #### - FinishesTheJob *Title Search *Actor Search
   - ManoJob
   - MrPOV
