@@ -204,8 +204,8 @@
  -  Fake Hospital
  -  Fake Agent UK
  -  Fake Cop
- -  #Fake Driving School
- -  #Fake Hostel
+ -  Fake Driving School
+ -  Fake Hostel
 #### - FameDigital *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  DevilsFilm
  -  PeterNorth
@@ -220,7 +220,7 @@
  -  NuruMassage
  -  SoapyMassage
  -  TrickySpa
-#### - FemdomEmpire *Title Search *Actor Search (adding Date will help match either)
+#### - FemdomEmpire / Feminized*Title Search *Actor Search (adding Date will help match either)
 #### - FinishesTheJob *Title Search *Actor Search
   - ManoJob
   - MrPOV
@@ -613,6 +613,7 @@
  -  Lesbea
  -  Massage Rooms
  -  MomXXX
+#### - XConfessions *Title Search *Actor Search
 #### - Xempire *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  Darkx
  -  Eroticax
