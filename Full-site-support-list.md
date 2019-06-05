@@ -22,7 +22,7 @@
  -  PixandVideo
 #### - AllHerLuv *Title Search *Actor Search
 #### - Amateur Allure *Title Search *Actor Search
-#### - Anilos *shoot ID (Anilos - id) *Date search
+#### - Anilos *SceneID (ie. [Anilos - 58180](https://anilos.com/video/watch/58180/body-language)) *Date Search
 #### - Babes Network *Title Search *Actor Search (adding Date will help match either)
  -  Babes
  -  Babes Unleashed
@@ -30,7 +30,7 @@
  -  Elegant Anal
  -  Office Obsession
  -  Stepmom Lessons
-#### - BaDoinkVR Network *Actor search, *Title Search (exact spelling)(e.g. Search for "BadoinkVR **actress name**" to choose from all scenes from actress OR .../**scene_title**-#####/ => Search for "BadoinkVR **Scene Title**" in the agent to match specific scene
+#### - BaDoinkVR Network *Title Search (exact spelling) *Actor Search (exact spelling)
  -  BaDoinkVR
  -  18VR
  -  BabeVR
@@ -107,7 +107,7 @@
   - TaliaShepard
 #### - Blacked *Title Search *Date/Actor Search
 #### - BlackedRaw *Title Search *Date/Actor Search
-#### - Black Valley Girls *Scene ID Search only
+#### - Black Valley Girls *SceneID Search (ie. [BlackValleyGirls - 827](https://www.blackvalleygirls.com/827/my-date-with-a-pornstar/evi-rei))
 #### - Blowpass *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  1000 Facials
  -  ImmoralLive
@@ -143,13 +143,13 @@
 -   Teens Like It Big
 -   Teens Like It Black
 -   ZZ Series
-#### - Bratty Sis *shoot ID (BrattySis - id) *Date search
+#### - Bratty Sis *SceneID (BrattySis - id) *Date Search
 #### - BurningAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - CzechVR *Actor Search (exact spelling)
  - CzechVR
  - CzechVR Casting
  - CzechVR Fetish
-#### - DDFNetwork - *Title Search/Actress
+#### - DDFNetwork - *Title Search *Actor Search
  -  1By-Day
  -  Cherry Jul
  -  DDF Busty
@@ -168,7 +168,7 @@
  -  Sex Video Casting
 #### - Deeper *Title Search *Date/Actor Search
 #### - DigitalPlayground *Title Search *Actor Search
-#### - Dogfart - *Title Search/Actress
+#### - Dogfart - *Title Search *Actor Search
  -  BarbCummings
  -  BlackMeatWhiteFeet
  -  BlacksOnBlondes
@@ -193,7 +193,7 @@
  -  WifeWriting
  -  ZebraGirls
 #### - Dorcel Club *Title Search
-#### - Dorcel Vision
+#### - Dorcel Vision *Title Search
 #### - EvilAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - FakeHub *Title Search
  -  FakeTaxi
@@ -211,7 +211,7 @@
  -  PeterNorth
  -  RoccoSiffredi
  -  TeraPatrick
-#### - FamilyStrokes *url Match *Unofficial Scene Title match
+#### - FamilyStrokes *URL Match (ie. [FamilyStrokes - 983/kali-roses/Try-This-Stepsis-Cooch-On-For-Size](https://www.familystrokes.com/scenes/983/kali-roses/Try-This-Stepsis-Cooch-On-For-Size)) *Unofficial Scene Title Match
 #### - FantasyMassage *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  AllGirlMassage
  -  FantasyMassage
@@ -244,15 +244,15 @@
  -  WebYoung
 #### - Gloryhole Secrets *Title Search (Title includes actress first name)
 #### - Hegre *Title Search
-#### - Hot Crazy Mess *shoot ID (HotCrazyMess - id) *Date search
-#### - Joymii *Title Search *Actor search
-#### - JulesJordan network - *Title Search/Actress
+#### - Hot Crazy Mess *SceneID Search (HotCrazyMess - id) *Date Search
+#### - Joymii *Title Search *Actor Search
+#### - JulesJordan network - *Title Search *Actor Search
  -  JulesJordan
  -  ManuelFerarra
  -  SpermSwallowers
  -  TheAssFactory
 #### - Kelly Madison *Title Search *Date/Actor Search
-#### - Kink.com network *Title Search *Actor Search *Partial Title or Actor + Shoot ID
+#### - Kink.com network *Title Search *Actor Search *Partial Title or Actor + SceneID
   - 30MinutesofTorment
   - BoundGangBangs
   - BoundGods
@@ -286,7 +286,7 @@
   - WhippedAss
   - WiredPussy
 #### - LegalPorno *Title Search
-#### - Manyvids (Manyvids - id)
+#### - Manyvids *SceneID Search (Manyvids - id)
 #### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  CherryPop
  -  DoghouseDigital
@@ -307,8 +307,8 @@
  -  Share My BF
  -  She's A Freak
  -  Stranded Teens
-#### - Mylf Network *URL Match
-#### - Naughty America Network *Date/Actor Search
+#### - Mylf Network *URL Match (ie. [Mylf - 1809/manicured-milf-masturbation](https://www.mylf.com/movies/1809/manicured-milf-masturbation))
+#### - Naughty America Network *Title Search *Date/Actor Search
 -   2 Chicks Same Time
 -   American Daydreams
 -   Anal College
@@ -365,7 +365,7 @@
 -   Watch Your Mom
 -   Watch Your Wife
 -   Wives on Vacation
-#### - NewSensations *Actress Search *DVD search (exact spellings)
+#### - NewSensations *Actress Search *DVD Search (exact spelling)
 #### - NF Busty *shoot ID (NFBusty - id) *Date search
 #### - Nubiles.net *Shoot ID (NubilesNet - id) *Date search
 #### - Nubiles-porn.com Network *Shoot ID (Nubilesporn - id) *Date search
@@ -448,7 +448,7 @@
 -   XXX Omas
 -   XXXShades
 #### - PornFidelity *Title Search *Date/Actor Search
-#### - PornPros Network *No Search available, exact URL match only
+#### - PornPros Network *Exact URL Match
   - 18YearsOld
   - 40ozBounce
   - CockCompetition
@@ -469,7 +469,7 @@
   - ShadyPi
   - SquirtDisgrace
   - TeenBFF
-#### - Other PornPros sites *No Search available, exact URL match only
+#### - Other PornPros sites *Exact URL Match
   - CastingCouch-X
   - Cum4K
   - Exotic4k
@@ -547,8 +547,8 @@
 #### - SexyHub *Title Search
 #### - Screwbox *Title Search *Actor Search
 #### - SexArt *Title Search *Actor Search
-#### - SexBabesVR *No Search available, exact URL match only (e.g. [https://sexbabesvr.com/virtualreality/scene/id/**225-welcum_sexy_architect**/](https://linkthe.net/?https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/) => Search for "SexBVR **225-welcum_sexy_architect**" in the agent to match)
-#### - Sis Loves Me *Scene ID Search only
+#### - SexBabesVR *Exact URL Match (ie. [SexBabesVR - 225-welcum_sexy_architect](https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/))
+#### - Sis Loves Me *SceneID Search (ie. [SisLovesMe - 43](https://www.sislovesme.com/43/Relatively-Hot-Relations/Alexa-Grace))
 #### - Spizoo *Title Search *Actor Search
   - FirstClassPOV
   - IntimateLesbians
@@ -589,24 +589,24 @@
 -   This Girl Sucks
 -   Titty Attack
 #### - TeenFidelity *Title Search *Date/Actor Search
-#### - That Sitcom Show *shoot ID (ThatSitcomShow - id) *Date search
+#### - That Sitcom Show *SceneID (ThatSitcomShow - id) *Date Search
 #### - TrenchcoatX *Title Search *Actor Search
 #### - Tushy *Title Search *Date/Actor Search
 #### - TushyRaw
-#### - Twistys
+#### - Twistys *Title Search *Date/Actor Search
 -   Mom Knows Best
 -   Twistys
 -   Twistys Hard
 -   When Girls Play
 #### - VRBangers *Title Search
 #### - VirtualRealPorn *Title Search (exact spelling)
-#### - VirtualTaboo *Title Search (true search, partial name allowed)
+#### - VirtualTaboo *Title Search
 #### - Vixen *Title Search *Date/Actor Search
-#### - Wankz Network *Title Search *Actor search
-#### - WankzVR Network *Title Search *Actor search
+#### - Wankz Network *Title Search *Actor Search
+#### - WankzVR Network *Title Search *Actor Search
   - WankzVR
   - MilfVR
-#### - X-Art *Title Search
+#### - X-Art *Title Search *Actor Search
  -  Dane Jones
  -  Fitness Rooms
  -  Girlfriends
