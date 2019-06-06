@@ -38,58 +38,58 @@
  -  KinkVR
  -  VRCosplayX
 #### - Bang Bros Network *Title Search *Date/Actor Search
--   Ass Parade
--   AvaSpice
--   Back Room Facials
--   Backroom MILF
--   Ball Honeys
--   Bang Bus
--   Bang Casting
--   Bang POV
--   Bang Tryouts
--   BangBros 18
--   BangBros Angels
--   Bangbros Clips
--   BangBros Remastered
--   Big Mouthfuls
--   Big Tit Cream Pie
--   Big Tits Round Asses
--   BlowJob Fridays
--   Blowjob Ninjas
--   Boob Squad
--   Brown Bunnies
--   Can He Score
--   Casting
--   Chongas
--   Colombia Fuck Fest
--   Dirty World Tour
--   Dorm Invasion
--   Facial Fest
--   Fuck Team Five
--   Glory Hole Loads
--   Latina Rampage
--   Living With Anna
--   Magical Feet
--   MILF Lessons
--   Milf Soup
--   MomIsHorny
--   Monsters of Cock
--   Mr CamelToe
--   Mr Anal
--   My Dirty Maid
--   My Life In Brazil
--   Newbie Black
--   Party of 3
--   Pawg
--   Penny Show
--   Porn Star Spa
--   Power Munch
--   Public Bang
--   Slutty White Girls
--   Stepmom Videos
--   Street Ranger
--   Tugjobs
--   Working Latinas
+ -  Ass Parade
+ -  AvaSpice
+ -  Back Room Facials
+ -  Backroom MILF
+ -  Ball Honeys
+ -  Bang Bus
+ -  Bang Casting
+ -  Bang POV
+ -  Bang Tryouts
+ -  BangBros 18
+ -  BangBros Angels
+ -  Bangbros Clips
+ -  BangBros Remastered
+ -  Big Mouthfuls
+ -  Big Tit Cream Pie
+ -  Big Tits Round Asses
+ -  BlowJob Fridays
+ -  Blowjob Ninjas
+ -  Boob Squad
+ -  Brown Bunnies
+ -  Can He Score
+ -  Casting
+ -  Chongas
+ -  Colombia Fuck Fest
+ -  Dirty World Tour
+ -  Dorm Invasion
+ -  Facial Fest
+ -  Fuck Team Five
+ -  Glory Hole Loads
+ -  Latina Rampage
+ -  Living With Anna
+ -  Magical Feet
+ -  MILF Lessons
+ -  Milf Soup
+ -  MomIsHorny
+ -  Monsters of Cock
+ -  Mr CamelToe
+ -  Mr Anal
+ -  My Dirty Maid
+ -  My Life In Brazil
+ -  Newbie Black
+ -  Party of 3
+ -  Pawg
+ -  Penny Show
+ -  Porn Star Spa
+ -  Power Munch
+ -  Public Bang
+ -  Slutty White Girls
+ -  Stepmom Videos
+ -  Street Ranger
+ -  Tugjobs
+ -  Working Latinas
 #### - BellaPass *Title Search
   - AleahJasmine
   - AlexisMonroe
@@ -147,43 +147,43 @@
 #### - Bratty Sis *SceneID (BrattySis - id) *Date Search
 #### - BurningAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - CzechAV Network *Title Search
- - Czech Amateurs
- - Czech Bangbus
- - Czech Bitch
- - Czech Cabins
- - Czech Couples
- - Czech Dungeon
+ -  Czech Amateurs
+ -  Czech Bangbus
+ -  Czech Bitch
+ -  Czech Cabins
+ -  Czech Couples
+ -  Czech Dungeon
  - Czech Estrogenolit
- - Czech Experiment
- - Czech Fantasy
- - Czech First
- - Czech Game
- - Czech Gangbang
- - Czech Garden Party
- - Czech Harem
- - Czech Home Orgy
- - Czech Lesbians
- - Czech Massage
- - Czech Mega Swingers
- - Czech Orgasm
- - Czech Parties
- - Czech Pawn Shop
- - Czech Pool
- - Czech Sauna
- - Czech Sharking
- - Czech Snooper
- - Czech Solarium
- - Czech Spy
- - Czech Streets
- - Czech Super Models
- - Czech Taxi
- - Czech Toilets
- - Czech Twins
- - Czech Wife Swap
+ -  Czech Experiment
+ -  Czech Fantasy
+ -  Czech First
+ -  Czech Game
+ -  Czech Gangbang
+ -  Czech Garden Party
+ -  Czech Harem
+ -  Czech Home Orgy
+ -  Czech Lesbians
+ -  Czech Massage
+ -  Czech Mega Swingers
+ -  Czech Orgasm
+ -  Czech Parties
+ -  Czech Pawn Shop
+ -  Czech Pool
+ -  Czech Sauna
+ -  Czech Sharking
+ -  Czech Snooper
+ -  Czech Solarium
+ -  Czech Spy
+ -  Czech Streets
+ -  Czech Super Models
+ -  Czech Taxi
+ -  Czech Toilets
+ -  Czech Twins
+ -  Czech Wife Swap
 #### - CzechVR *Actor Search (exact spelling)
- - CzechVR
- - CzechVR Casting
- - CzechVR Fetish
+ -  CzechVR
+ -  CzechVR Casting
+ -  CzechVR Fetish
 #### - DDFNetwork - *Title Search *Actor Search
  -  1By-Day
  -  Cherry Jul
@@ -257,9 +257,9 @@
  -  TrickySpa
 #### - FemdomEmpire / Feminized *Title Search *Actor Search (adding Date will help match either)
 #### - FinishesTheJob *Title Search *Actor Search
-  - ManoJob
-  - MrPOV
-  - TheDickSuckers
+ -  ManoJob
+ -  MrPOV
+ -  TheDickSuckers
 #### - First Anal Quest *Title Search *Actor Search
 #### - Full Porn Network *Title Search *Actor Search (adding Date will help match either)
  -  Analized
@@ -320,6 +320,10 @@
   - WaterBondage
   - WhippedAss
   - WiredPussy
+#### - Karups
+ -  Karups Private Collection
+ -  Karups Hometown Amateurs
+ -  Karups Older Women
 #### - LegalPorno *Title Search
 #### - Manyvids *SceneID Search (Manyvids - id)
 #### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
@@ -624,23 +628,59 @@
 -   This Girl Sucks
 -   Titty Attack
 #### - TeenFidelity *Title Search *Date/Actor Search
+#### - TeenMegaWorld Network
+ -  18 First Sex
+ -  ATMovs
+ -  About Girls Love
+ -  Anal Angels
+ -  Anal Beauty
+ -  Beauty 4K
+ -  BeautyAngels
+ -  Coeds Reality
+ -  Creampie Angels
+ -  Dirty Coach
+ -  Dirty Doctor
+ -  el Porno Latino
+ -  ExGfBox
+ -  First BGG
+ -  Fuck Studies
+ -  Gag N Gape
+ -  Home Teen Vids
+ -  Home Toy Teens
+ -  Lolly Hardcore
+ -  No Boring
+ -  Nubile Girls HD
+ -  NylonsX
+ -  Old N Young
+ -  Private Teen Video
+ -  Solo Teen Girls
+ -  Squirting Virgin
+ -  Teen Sex Mania
+ -  Teen Stars Only
+ -  Teens 3 Some
+ -  TmwVRnet
+ -  Tricky Masseur
+ -  WOW Orgasms
+ -  Watch Me Fucked
+ -  X Angels
+ -  Teen Sex Movs
 #### - That Sitcom Show *SceneID (ThatSitcomShow - id) *Date Search
 #### - TrenchcoatX *Title Search *Actor Search
 #### - Tushy *Title Search *Date/Actor Search
 #### - TushyRaw
 #### - Twistys *Title Search *Date/Actor Search
--   Mom Knows Best
--   Twistys
--   Twistys Hard
--   When Girls Play
+ -  Mom Knows Best
+ -  Twistys
+ -  Twistys Hard
+ -  When Girls Play
 #### - VRBangers *Title Search
 #### - VirtualRealPorn *Title Search (exact spelling)
 #### - VirtualTaboo *Title Search
 #### - Vixen *Title Search *Date/Actor Search
 #### - Wankz Network *Title Search *Actor Search
 #### - WankzVR Network *Title Search *Actor Search
-  - WankzVR
-  - MilfVR
+ -  WankzVR
+ -  MilfVR
 #### - X-Art *Title Search *Actor Search
  -  Dane Jones
  -  Fitness Rooms
