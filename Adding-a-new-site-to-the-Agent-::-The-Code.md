@@ -1,4 +1,4 @@
-The code is by far the most complicated of the three steps. I would suggest either starting with an existing code file (usually named siteSomething.py or networkSomething.py). The newer files often contain the best code, so try to copy one that has the newest Modified Date as your template to begin and rename it appropriate for the site you're adding.
+The code is by far the most complicated of the three steps. I would suggest starting with the template file (siteTemplate.py) and then referencing other siteXXX.py or networkXXX.py files if need be.
 
 The site code file has 2 major functions, one to search() for results on your new site, and one to update() metadata once a specific result is matched. The best case scenario is to use the original site's own search function to find results. If they don't have one, you will have to get creative and either set the search function up for direct URL matching, or if it's a small site, you might be able to just work your way through the pages listing all the scenes. For this example, let's assume the site you're adding has a search function.
 
