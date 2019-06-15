@@ -22,7 +22,7 @@
  -  PixandVideo
 #### - AllHerLuv *Title Search *Actor Search
 #### - Amateur Allure *Title Search *Actor Search
-#### - Anilos *SceneID (ie. [Anilos - 58180](https://anilos.com/video/watch/58180/body-language)) *Date Search
+#### - Anilos *SceneID Match (Adding Date Helps) (ie. [Anilos - 58180](https://anilos.com/video/watch/58180/body-language))
 #### - ArchAngel *Title Search *Actor Search
 #### - Babes Network *Title Search *Actor Search (adding Date will help match either)
  -  Babes
@@ -347,7 +347,7 @@
  -  Share My BF
  -  She's A Freak
  -  Stranded Teens
-#### - Mylf Network *URL Match (ie. [Mylf - 1809/manicured-milf-masturbation](https://www.mylf.com/movies/1809/manicured-milf-masturbation))
+#### - Mylf Network *URL Match (ie. [Mylf - 1809/manicured-milf-masturbation](https://www.mylf.com/movies/1809/manicured-milf-masturbation)) **[See Notes](https://github.com/PAhelper/PhoenixAdult.bundle/wiki/%2A%2AFull-site-support-list%2A%2A/_edit#notes)
  -  Mylf
  -  MylfBoss
  -  MylfBlows
@@ -745,3 +745,7 @@
  -  Eroticax
  -  Hardx
  -  Lesbianx
+
+#### Notes:
+
+** Date can be added manually by entering it as part of the Search Term (ie. Mylf - 2019.01.01 - 1809/manicured-milf-masturbation)
