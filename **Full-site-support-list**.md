@@ -748,4 +748,4 @@
 
 #### Notes:
 
-** Date can be added manually by entering it as part of the Search Term (ie. Mylf - 2019.01.01 - 1809/manicured-milf-masturbation)
+** Date can be added manually via filename/search term (ie. Mylf - 2019.01.01 - 1809/manicured-milf-masturbation)
