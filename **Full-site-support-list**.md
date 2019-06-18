@@ -24,7 +24,7 @@
 #### - Amateur Allure *Title Search *Actor Search
 #### - Anilos *SceneID Match (Adding Date Helps) (ie. [Anilos - 58180](https://anilos.com/video/watch/58180/body-language))
 #### - ArchAngel *Title Search *Actor Search
-#### - Babes Network *Title Search *Actor Search (adding Date will help match either)
+#### - Babes Network *SceneID Match (Adding Title Helps)
  -  Babes
  -  Babes Unleashed
  -  Black is Better
@@ -248,7 +248,7 @@
  -  RoccoSiffredi
  -  TeraPatrick
 #### - FamilyStrokes *URL Match (ie. [FamilyStrokes - 983/kali-roses/Try-This-Stepsis-Cooch-On-For-Size](https://www.familystrokes.com/scenes/983/kali-roses/Try-This-Stepsis-Cooch-On-For-Size)) *Unofficial Scene Title Match
-#### - FantasyMassage *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - FantasyMassage *Title Search *Date/Actor Search *SceneID Search
  -  AllGirlMassage
  -  FantasyMassage
  -  MassageParlor
@@ -256,13 +256,14 @@
  -  NuruMassage
  -  SoapyMassage
  -  TrickySpa
-#### - FemdomEmpire / Feminized *Title Search *Actor Search (adding Date will help match either)
+#### - FemdomEmpire / Feminized *Title Search *Actor/Date Search
 #### - FinishesTheJob *Title Search *Actor Search
  -  ManoJob
  -  MrPOV
  -  TheDickSuckers
 #### - First Anal Quest *Title Search *Actor Search
-#### - Full Porn Network *Title Search *Actor Search (adding Date will help match either)
+#### - FuckedHard18 *Title Search *Actor/Date Search
+#### - Full Porn Network *Title Search *Actor/Date Search
  -  Analized
  -  Bad Daddy POV
  -  DTF Sluts
@@ -280,7 +281,7 @@
  -  WebYoung
 #### - Gloryhole Secrets *Title Search (Title includes actress first name)
 #### - Hegre *Title Search
-#### - Hot Crazy Mess *SceneID Search (HotCrazyMess - id) *Date Search
+#### - Hot Crazy Mess *SceneID Match (HotCrazyMess - id) *Date Search
 #### - Joymii *Title Search *Actor Search
 #### - JulesJordan network - *Title Search *Actor Search
  -  JulesJordan
@@ -295,7 +296,6 @@
   - BoundinPublic
   - BrutalSessions
   - ButtMachineBoys
-  - ChantasBitches
   - DeviceBondage
   - DivineBitches
   - Electrosluts
@@ -321,13 +321,17 @@
   - WaterBondage
   - WhippedAss
   - WiredPussy
+  - CaptiveMale (Twisted Factory Channel)
+  - ChantasBitches (Twisted Factory Channel)
+  - FuckedandBound (Twisted Factory Channel)
 #### - Karups
  -  Karups Private Collection
  -  Karups Hometown Amateurs
  -  Karups Older Women
 #### - LegalPorno *Title Search
-#### - Manyvids *SceneID Search (Manyvids - id)
-#### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - Love Her Feet *Title Search *Actor/Date Search
+#### - ManyVids *SceneID Match (Adding Title Helps)
+#### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search
  -  CherryPop
  -  DoghouseDigital
  -  LesbianOlderYounger
@@ -335,7 +339,7 @@
  -  SweetheartVideo
  -  SweetSinner
 #### - MissaX *Title Search *Actor Search
-#### - Mofos Network *Title Search *Actor Search (adding Date will help match either)
+#### - Mofos Network *SceneID Match (Adding Title Helps)
  -  Don't Break Me
  -  I Know That Girl
  -  Latina Sextapes
@@ -347,6 +351,7 @@
  -  Share My BF
  -  She's A Freak
  -  Stranded Teens
+#### - MomPOV *Title Search *Date Search
 #### - Mylf Network *URL Match (ie. [Mylf - 1809/manicured-milf-masturbation](https://www.mylf.com/movies/1809/manicured-milf-masturbation)) **[See Notes](https://github.com/PAhelper/PhoenixAdult.bundle/wiki/**Full-site-support-list**#notes)
  -  Mylf
  -  MylfBoss
@@ -453,7 +458,7 @@
  -  PurePOV
  -  SpermSwap
  -  TamedTeens
-#### - PervMom *URL match only (e.g. /61/nuts-about-my-stepmom/aaliyah-love/part-1)
+#### - PervMom *URL Match (e.g. /61/nuts-about-my-stepmom/aaliyah-love/part-1)
 #### - Porndoe Premium Network *Title Search *Date/Actor Search
 -   A Girl Knows
 -   Badtime Stories
@@ -500,7 +505,7 @@
 -   XXX Omas
 -   XXXShades
 #### - PornFidelity *Title Search *Date/Actor Search
-#### - PornPros Network *Exact URL Match
+#### - PornPros Network *URL Match
   - 18YearsOld
   - 40ozBounce
   - CockCompetition
@@ -521,7 +526,7 @@
   - ShadyPi
   - SquirtDisgrace
   - TeenBFF
-#### - Other PornPros sites *Exact URL Match
+#### - Other PornPros sites *URL Match
   - CastingCouch-X
   - Cum4K
   - Exotic4k
@@ -539,7 +544,7 @@
 #### - Private
   - Anal Introductions
   - Blacks on Sluts
-  - I confess Files
+  - I Confess Files
   - Mission Ass Possible
   - Private
   - Private Fetish
@@ -549,6 +554,7 @@
   - Russian Teen Ass
   - Sex on the beach
   - Tight and Teen
+#### - PropertySex *SceneID Match (Adding Title Helps)
 #### - PureTaboo *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - Reality Kings Network *Title Search
 -   40 Inch Plus
@@ -600,7 +606,7 @@
 #### - SexyHub *Title Search
 #### - Screwbox *Title Search *Actor Search
 #### - SexArt *Title Search *Actor Search
-#### - SexBabesVR *Exact URL Match (ie. [SexBabesVR - 225-welcum_sexy_architect](https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/))
+#### - SexBabesVR *URL Match (ie. [SexBabesVR - 225-welcum_sexy_architect](https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/))
 #### - SinsVR
 #### - Sis Loves Me *SceneID Search (ie. [SisLovesMe - 43](https://www.sislovesme.com/43/Relatively-Hot-Relations/Alexa-Grace))
 #### - Spizoo *Title Search *Actor Search
@@ -684,8 +690,8 @@
 #### - Tonights Girlfriend
 #### - TrenchcoatX *Title Search *Actor Search
 #### - Tushy *Title Search *Date/Actor Search
-#### - TushyRaw
-#### - Twistys *Title Search *Date/Actor Search
+#### - TushyRaw *URL Match
+#### - Twistys *SceneID Match (Adding Title Helps)
  -  Mom Knows Best
  -  Twistys
  -  Twistys Hard
@@ -732,7 +738,8 @@
 #### - WankzVR Network *Title Search *Actor Search
  -  WankzVR
  -  MilfVR
-#### - X-Art *Title Search *Actor Search
+#### - We Are Hairy *Title Search *Actor/Date Search
+#### - X-Art *Title Search *Actor/Date Search
  -  Dane Jones
  -  Fitness Rooms
  -  Girlfriends
