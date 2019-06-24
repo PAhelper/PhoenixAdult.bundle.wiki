@@ -341,13 +341,16 @@
 #### - MissaX *Title Search *Actor Search
 #### - Mofos Network *SceneID Only (Adding Title Helps)
  -  Don't Break Me
+ -  Girls Gone Pink
  -  I Know That Girl
  -  Latina Sextapes
  -  Let's Try Anal
  -  Mofos
  -  Mofos B Sides
+ -  Mofos Lab
  -  Pervs On Patrol
  -  Public Pickups
+ -  Real Slut Party
  -  Share My BF
  -  She's A Freak
  -  Stranded Teens
