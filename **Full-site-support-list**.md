@@ -24,7 +24,7 @@
 #### - Amateur Allure *Title Search *Actor Search
 #### - Anilos *SceneID Match (Adding Date Helps) (ie. [Anilos - 58180](https://anilos.com/video/watch/58180/body-language))
 #### - ArchAngel *Title Search *Actor Search
-#### - Babes Network *SceneID Match (Adding Title Helps)
+#### - Babes Network *SceneID Only (Adding Title Helps)
  -  Babes
  -  Babes Unleashed
  -  Black is Better
@@ -230,7 +230,7 @@
  -  ZebraGirls
 #### - Dorcel Club *Title Search
 #### - Dorcel Vision *Title Search
-#### - EvilAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - EvilAngel *Title Search *Actor Search *True SceneID Search *Date Match (found at the end of the URL)
 #### - FakeHub *Title Search
  -  FakeTaxi
  -  Fakehub Originals
@@ -289,7 +289,7 @@
  -  SpermSwallowers
  -  TheAssFactory
 #### - Kelly Madison *Title Search *Date/Actor Search
-#### - Kink.com network *Title Search *Actor Search *Partial Title or Actor + SceneID
+#### - Kink.com network *Title Search *Actor Search *SceneID Match
   - 30MinutesofTorment
   - BoundGangBangs
   - BoundGods
@@ -330,7 +330,7 @@
  -  Karups Older Women
 #### - LegalPorno *Title Search
 #### - Love Her Feet *Title Search *Actor/Date Search
-#### - ManyVids *SceneID Match (Adding Title Helps)
+#### - ManyVids *SceneID Only (Adding Title Helps)
 #### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search
  -  CherryPop
  -  DoghouseDigital
@@ -339,7 +339,7 @@
  -  SweetheartVideo
  -  SweetSinner
 #### - MissaX *Title Search *Actor Search
-#### - Mofos Network *SceneID Match (Adding Title Helps)
+#### - Mofos Network *SceneID Only (Adding Title Helps)
  -  Don't Break Me
  -  I Know That Girl
  -  Latina Sextapes
@@ -352,7 +352,7 @@
  -  She's A Freak
  -  Stranded Teens
 #### - MomPOV *Title Search *Date Search
-#### - Mylf Network *URL Match (ie. [Mylf - 1809/manicured-milf-masturbation](https://www.mylf.com/movies/1809/manicured-milf-masturbation)) **[See Notes](https://github.com/PAhelper/PhoenixAdult.bundle/wiki/**Full-site-support-list**#notes)
+#### - Mylf Network *URL Match *Date Add (ie. [Mylf - 1809/manicured-milf-masturbation](https://www.mylf.com/movies/1809/manicured-milf-masturbation)) **[See Notes](https://github.com/PAhelper/PhoenixAdult.bundle/wiki/**Full-site-support-list**#notes)
  -  Mylf
  -  MylfBoss
  -  MylfBlows
@@ -554,7 +554,7 @@
   - Russian Teen Ass
   - Sex on the beach
   - Tight and Teen
-#### - PropertySex *SceneID Match (Adding Title Helps)
+#### - PropertySex *SceneID Only (Adding Title Helps)
 #### - PureTaboo *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - Reality Kings Network *Title Search
 -   40 Inch Plus
@@ -608,7 +608,7 @@
 #### - SexArt *Title Search *Actor Search
 #### - SexBabesVR *URL Match (ie. [SexBabesVR - 225-welcum_sexy_architect](https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/))
 #### - SinsVR
-#### - Sis Loves Me *SceneID Search (ie. [SisLovesMe - 43](https://www.sislovesme.com/43/Relatively-Hot-Relations/Alexa-Grace))
+#### - SisLovesMe *SceneID Only (Adding Title Helps) *Date Add
 #### - Spizoo *Title Search *Actor Search
   - FirstClassPOV
   - IntimateLesbians
@@ -618,7 +618,7 @@
   - RawAttack
   - TheStripperExperience
 #### - StasyQ VR
-#### - Swallowed / TrueAnal / Nymphos *Title Search (Title includes actress first name)
+#### - Swallowed / TrueAnal / Nymphos *SceneID Only *Date Match
 #### - Swallow Salon *Title Search *Actor Search
 #### - TeamSkeet Network *Title Search *Date/Actor Search
 -   Badmilfs
@@ -691,7 +691,7 @@
 #### - TrenchcoatX *Title Search *Actor Search
 #### - Tushy *Title Search *Date/Actor Search
 #### - TushyRaw *URL Match
-#### - Twistys *SceneID Match (Adding Title Helps)
+#### - Twistys *SceneID Only (Adding Title Helps)
  -  Mom Knows Best
  -  Twistys
  -  Twistys Hard
