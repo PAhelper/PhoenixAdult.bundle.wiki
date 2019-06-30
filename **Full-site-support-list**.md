@@ -22,7 +22,6 @@
  -  PixandVideo
 #### - AllHerLuv *Title Search *Actor Search
 #### - Amateur Allure *Title Search *Actor Search
-#### - Anilos *SceneID Match (Adding Date Helps) (ie. [Anilos - 58180](https://anilos.com/video/watch/58180/body-language))
 #### - ArchAngel *Title Search *Actor Search
 #### - Babes Network *SceneID Only (Adding Title Helps)
  -  Babes
@@ -144,7 +143,6 @@
 -   Teens Like It Big
 -   Teens Like It Black
 -   ZZ Series
-#### - Bratty Sis *SceneID (BrattySis - id) *Date Search
 #### - BurningAngel *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
 #### - CzechAV Network *Title Search
  -  Czech Amateurs
@@ -281,7 +279,6 @@
  -  WebYoung
 #### - Gloryhole Secrets *Title Search (Title includes actress first name)
 #### - Hegre *Title Search
-#### - Hot Crazy Mess *SceneID Match (HotCrazyMess - id) *Date Search
 #### - Joymii *Title Search *Actor Search
 #### - JulesJordan network - *Title Search *Actor Search
  -  JulesJordan
@@ -432,9 +429,7 @@
 -   Watch Your Wife
 -   Wives on Vacation
 #### - NewSensations *Actress Search *DVD Search (exact spelling)
-#### - NF Busty *shoot ID (NFBusty - id) *Date search
-#### - Nubiles.net *Shoot ID (NubilesNet - id) *Date search
-#### - Nubiles-porn.com Network *Shoot ID (Nubilesporn - id) *Date search
+#### - Nubiles-Porn Network *SceneID *Date Match
   - Bad Teens Punished
   - Bountyhunter Porn
   - Daddy's Lil Angel
@@ -445,11 +440,18 @@
   - Nubiles Porn
   - Nubiles Unscripted
   - Petite Ballerinas Fucked
-  - Petite Hd Porn
+  - Petite HD Porn
   - Princess Cum
   - Step Siblings Caught
   - Teacher Fucks Teens
-#### - Nubilesfilms *shoot ID (Nubilesfilms - id) *Date search
+#### - Other Nubiles Sites *SceneID *Date Match
+  - Anilos
+  - Bratty Sis
+  - Hot Crazy Mess
+  - NF Busty
+  - Nubilesfilms
+  - NubilesNet
+  - That Sitcom Show
 #### - OpenlifeNetwork *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  AbbeyBrooks
  -  AshleyFires
@@ -695,7 +697,6 @@
  -  Watch Me Fucked
  -  X Angels
  -  Teen Sex Movs
-#### - That Sitcom Show *SceneID (ThatSitcomShow - id) *Date Search
 #### - Tonights Girlfriend 
 #### - TransAngels *Title/Actor Search *Date Match
 #### - TrenchcoatX *Title Search *Actor Search
@@ -776,4 +777,5 @@
 #### - DadCrush *SceneID *Date Add
 #### - Step Secrets *Title/Actor Search *Date Match
 #### - VRHush *DirectURL
+
 
