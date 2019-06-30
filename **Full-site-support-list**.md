@@ -31,8 +31,7 @@
  -  Elegant Anal
  -  Office Obsession
  -  Stepmom Lessons
-#### - Baeb
-#### - BaDoinkVR Network *Title Search (exact spelling) *Actor Search (exact spelling)
+#### - BaDoinkVR Network *Title/Actor Search *Date Match
  -  BaDoinkVR
  -  18VR
  -  BabeVR
@@ -204,7 +203,7 @@
  -  Sex Video Casting
 #### - Deeper *Title Search *Date/Actor Search
 #### - DigitalPlayground *Title Search *Actor Search
-#### - Dogfart - *Title Search *Actor Search
+#### - Dogfart - *Title/Actor Search *Date Add
  -  BarbCummings
  -  BlackMeatWhiteFeet
  -  BlacksOnBlondes
@@ -254,6 +253,7 @@
  -  MassageParlor
  -  MilkingTable
  -  NuruMassage
+ -  POVMassage
  -  SoapyMassage
  -  TrickySpa
 #### - FemdomEmpire / Feminized *Title Search *Actor/Date Search
@@ -331,6 +331,11 @@
 #### - LegalPorno *Title Search
 #### - Love Her Feet *Title Search *Actor/Date Search
 #### - ManyVids *SceneID Only (Adding Title Helps)
+#### - MetArt Network *Title Search *Actor Search
+ -  MetArt
+ -  MetArtX
+ -  SexArt
+ -  Viv Thomas
 #### - MileHighNetwork *Title Search *Date/Actor Search *SceneID Search
  -  CherryPop
  -  DoghouseDigital
@@ -415,6 +420,7 @@
 -   Open Family
 -   Perfect Fucking Strangers Classic
 -   Seduced By A Cougar
+-   Show My BF
 -   Sleazy Stepdad
 -   Slut Stepmom
 -   Slut Stepsister
@@ -530,6 +536,7 @@
   - SquirtDisgrace
   - TeenBFF
 #### - Other PornPros sites *URL Match
+  - Baeb
   - CastingCouch-X
   - Cum4K
   - Exotic4k
@@ -605,10 +612,8 @@
 -   VIP Crew
 -   We Live Together
 -   Wives in Pantyhose
-#### - SexArt
 #### - SexyHub *Title Search
 #### - Screwbox *Title Search *Actor Search
-#### - SexArt *Title Search *Actor Search
 #### - SexBabesVR *URL Match (ie. [SexBabesVR - 225-welcum_sexy_architect](https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/))
 #### - SinsVR
 #### - SisLovesMe *SceneID Only (Adding Title Helps) *Date Add
@@ -621,6 +626,7 @@
   - RawAttack
   - TheStripperExperience
 #### - StasyQ VR
+#### - Straplezz *DirectURL
 #### - Swallowed / TrueAnal / Nymphos *SceneID Only *Date Match
 #### - Swallow Salon *Title Search *Actor Search
 #### - TeamSkeet Network *Title Search *Date/Actor Search
@@ -700,7 +706,6 @@
  -  Twistys
  -  Twistys Hard
  -  When Girls Play
-#### - Viv Thomas *Title Search
 #### - VRBangers
 #### - VirtualRealPorn *Title Search (exact spelling)
 #### - VirtualTaboo *Title Search
@@ -760,3 +765,15 @@
 #### Notes:
 
 ** Date can be added manually via filename/search term (ie. Mylf - 2019.01.01 - 1809/manicured-milf-masturbation)
+
+
+#### - Little Caprice *Title/Actor Search * Date Match
+#### - WowGirls *Title/Actor Search *Date Add
+#### - VIPissy *Title/Actor Search *Date Add
+#### - GirlsOutWest *DirectURL
+#### - Girls Rimming *DirectURL
+#### - Gangbang Creampie *Title/Actor Search *Date Match
+#### - DadCrush *SceneID *Date Add
+#### - Step Secrets *Title/Actor Search *Date Match
+#### - VRHush *DirectURL
+
