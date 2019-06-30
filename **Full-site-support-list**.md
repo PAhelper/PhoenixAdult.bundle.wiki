@@ -1,5 +1,6 @@
 # All supported networks and sites
 ## Includes the functioning search methods as well
+**Date Add** - Useful when sites don't provide release dates. Date can be added manually via filename/search term (ie. Mylf - 2019.01.01 - 1809/manicured-milf-masturbation).
 
 #### - 21Naturals *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  21Naturals
@@ -151,7 +152,7 @@
  -  Czech Cabins
  -  Czech Couples
  -  Czech Dungeon
- - Czech Estrogenolit
+ -  Czech Estrogenolit
  -  Czech Experiment
  -  Czech Fantasy
  -  Czech First
@@ -182,6 +183,7 @@
  -  CzechVR
  -  CzechVR Casting
  -  CzechVR Fetish
+#### - DadCrush *SceneID *Date Add
 #### - DDFNetwork - *Title Search *Actor Search
  -  1By-Day
  -  Cherry Jul
@@ -255,7 +257,7 @@
  -  SoapyMassage
  -  TrickySpa
 #### - FemdomEmpire / Feminized *Title Search *Actor/Date Search
-#### - FinishesTheJob *Title Search *Actor Search
+#### - FinishesTheJob *Title Search *Actor Search *Date Match
  -  ManoJob
  -  MrPOV
  -  TheDickSuckers
@@ -270,7 +272,10 @@
  -  Pervert Gallery
  -  POV Perverts
  -  Twisted Visual
+#### - Gangbang Creampie *Title/Actor Search *Date Match
 #### - GirlfriendsFilms *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
+#### - GirlsOutWest *DirectURL
+#### - Girls Rimming *DirectURL
 #### - Girlsway *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
  -  GirlsTryAnal
  -  GirlswayOriginals
@@ -321,11 +326,12 @@
   - CaptiveMale (Twisted Factory Channel)
   - ChantasBitches (Twisted Factory Channel)
   - FuckedandBound (Twisted Factory Channel)
-#### - Karups
+#### - Karups *Actor Search *Date Match
  -  Karups Private Collection
  -  Karups Hometown Amateurs
  -  Karups Older Women
 #### - LegalPorno *Title Search
+#### - Little Caprice *Title/Actor Search *Date Match
 #### - Love Her Feet *Title Search *Actor/Date Search
 #### - ManyVids *SceneID Only (Adding Title Helps)
 #### - MetArt Network *Title Search *Actor Search
@@ -357,7 +363,7 @@
  -  She's A Freak
  -  Stranded Teens
 #### - MomPOV *Title Search *Date Search
-#### - Mylf Network *URL Match *Date Add (ie. [Mylf - 1809/manicured-milf-masturbation](https://www.mylf.com/movies/1809/manicured-milf-masturbation)) **[See Notes](https://github.com/PAhelper/PhoenixAdult.bundle/wiki/**Full-site-support-list**#notes)
+#### - Mylf Network *URL Match *Date Add (ie. [Mylf - 1809/manicured-milf-masturbation](https://www.mylf.com/movies/1809/manicured-milf-masturbation))
  -  Mylf
  -  MylfBoss
  -  MylfBlows
@@ -553,7 +559,7 @@
   - SpyFam
   - Tiny4k
 #### - PrettyDirty *Title Search *Date/Actor Search *SceneID Search (found at the end of the URL)
-#### - Private
+#### - Private *Title Search *Actor Search
   - Anal Introductions
   - Blacks on Sluts
   - I Confess Files
@@ -617,7 +623,7 @@
 #### - SexyHub *Title Search
 #### - Screwbox *Title Search *Actor Search
 #### - SexBabesVR *URL Match (ie. [SexBabesVR - 225-welcum_sexy_architect](https://sexbabesvr.com/virtualreality/scene/id/225-welcum_sexy_architect/))
-#### - SinsVR
+#### - SinsVR *SceneID Only
 #### - SisLovesMe *SceneID Only (Adding Title Helps) *Date Add
 #### - Spizoo *Title Search *Actor Search
   - FirstClassPOV
@@ -627,7 +633,8 @@
   - PornstarTease
   - RawAttack
   - TheStripperExperience
-#### - StasyQ VR
+#### - StasyQ VR *SceneID Only
+#### - Step Secrets *Title/Actor Search *Date Match
 #### - Straplezz *DirectURL
 #### - Swallowed / TrueAnal / Nymphos *SceneID Only *Date Match
 #### - Swallow Salon *Title Search *Actor Search
@@ -661,7 +668,7 @@
 -   This Girl Sucks
 -   Titty Attack
 #### - TeenFidelity *Title Search *Date/Actor Search
-#### - TeenMegaWorld Network
+#### - TeenMegaWorld Network *Title/Actor Search *Date Match
  -  18 First Sex
  -  ATMovs
  -  About Girls Love
@@ -697,7 +704,7 @@
  -  Watch Me Fucked
  -  X Angels
  -  Teen Sex Movs
-#### - Tonights Girlfriend 
+#### - Tonights Girlfriend *Actor Search
 #### - TransAngels *Title/Actor Search *Date Match
 #### - TrenchcoatX *Title Search *Actor Search
 #### - Tushy *Title Search *Date/Actor Search
@@ -707,10 +714,12 @@
  -  Twistys
  -  Twistys Hard
  -  When Girls Play
-#### - VRBangers
+#### - VIPissy *Title/Actor Search *Date Add
 #### - VirtualRealPorn *Title Search (exact spelling)
 #### - VirtualTaboo *Title Search
 #### - Vixen *Title Search *Date/Actor Search
+#### - VRBangers *Title/Actor Search *Date Match
+#### - VRHush *DirectURL
 #### - Wankz Network *Title Search *Actor Search
  -  4K Desire
  -  All Interracial
@@ -749,6 +758,7 @@
  -  WankzVR
  -  MilfVR
 #### - We Are Hairy *Title Search *Actor/Date Search
+#### - WowGirls *Title/Actor Search *Date Add
 #### - X-Art *Title Search *Actor/Date Search
  -  Dane Jones
  -  Fitness Rooms
@@ -762,20 +772,3 @@
  -  Eroticax
  -  Hardx
  -  Lesbianx
-
-#### Notes:
-
-** Date can be added manually via filename/search term (ie. Mylf - 2019.01.01 - 1809/manicured-milf-masturbation)
-
-
-#### - Little Caprice *Title/Actor Search * Date Match
-#### - WowGirls *Title/Actor Search *Date Add
-#### - VIPissy *Title/Actor Search *Date Add
-#### - GirlsOutWest *DirectURL
-#### - Girls Rimming *DirectURL
-#### - Gangbang Creampie *Title/Actor Search *Date Match
-#### - DadCrush *SceneID *Date Add
-#### - Step Secrets *Title/Actor Search *Date Match
-#### - VRHush *DirectURL
-
-
