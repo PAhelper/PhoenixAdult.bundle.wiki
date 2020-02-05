@@ -36,7 +36,7 @@ A few lines up again and we can see the page the script was looking at
 
 Heres how I resolve it.
 Go to the page it is looking at. Based on context you should be able to tell it is correct (not a bad URL etc)
-Press ctrl+shit+i or right click inspect to inspect the page
+Press ctrl+shift+i or right click inspect to inspect the page
 
 Using the chropath chrome extension or an equivalent xpath browser check what the existing code is returning
 In this example `//a[@class= "title"]` doesn't give any results so there must have been a site change. 
