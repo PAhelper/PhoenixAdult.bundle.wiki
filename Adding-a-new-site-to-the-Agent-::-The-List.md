@@ -1,10 +1,14 @@
 First step is to gather some basic information about your new site and add it to the big list of supported sites found in PAsearchSites.py. The four pieces of information you'll need about the new site are the name, the name, the base site URL, and the search page URL. Together it will look something like this:
 
-`searchSites[540] = ["Porn", "Porn", "http://www.porn.com","http://www.porn.com/videos/search?q=" ]`
+```python
+searchSites[540] = ["Porn", "Porn", "http://www.porn.com", "http://www.porn.com/videos/search?q="]
+```
 
 Make sure you increment the number in brackets when adding your new site. You'll also need to increment the number in the variable declaration at the top of the list. It looks something like this:
 
-`searchSites = [None] * 541`
+```python
+searchSites = [None] * 541
+```
 
 The declaration at the top should always be one number bigger than the last number in the list. So if you add site 678, then make the declaration at the top be `searchSites = [None] * 679`.
 
