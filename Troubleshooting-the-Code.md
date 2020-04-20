@@ -3,8 +3,8 @@
 ***
 
 # List Index Out of Range
-
-```2019-11-22 06:34:56,832 (19fc) :  INFO (logkit:16) - ^^^^^^^ siteID: 537
+```
+2019-11-22 06:34:56,832 (19fc) :  INFO (logkit:16) - ^^^^^^^ siteID: 537
 2019-11-22 06:34:56,832 (19fc) :  INFO (logkit:16) - ^^^^^^^ Shortening Title
 2019-11-22 06:34:56,832 (19fc) :  INFO (logkit:16) - bountyhunter porn vs bountyhunter porn
 2019-11-22 06:34:56,834 (19fc) :  INFO (logkit:16) - 1
@@ -29,7 +29,7 @@ IndexError: list index out of range
 
 The last line of the error says list index out of range. this means we provided a list that was shorter than the code was expecting (often it is empty completely)
 
-Look at the next line up. It tells us there is an issue with line 12 in networkNubiles.py and gives us the line. `titleNoFormatting = searchResult.xpath('//span[@class= "title"]/a')[0].text_content().strip()`
+Look at the next line up. It tells us there is an issue with line 12 in networkNubiles.py and gives us the line. `titleNoFormatting = searchResult.xpath('//span[@class="title"]/a')[0].text_content().strip()`
 
 A few lines up again and we can see the page the script was looking at 
 `https://nubiles-porn.com/video/website/23/date/2015-12-18/2015-12-18`
@@ -39,7 +39,7 @@ Go to the page it is looking at. Based on context you should be able to tell it 
 Press ctrl+shift+i or right click inspect to inspect the page
 
 Using the chropath chrome extension or an equivalent xpath browser check what the existing code is returning
-In this example `//a[@class= "title"]` doesn't give any results so there must have been a site change. 
+In this example `//a[@class="title"]` doesn't give any results so there must have been a site change. 
 
 By right clicking an inspecting specifically on the title under the poster for the appropriate scene we can hopefully start to browse the right area of the webpage content. 
 
@@ -54,10 +54,10 @@ By expanding out the elements below figcaption we now see that in the a element 
 ![image](https://user-images.githubusercontent.com/24822223/69372393-bae03c80-0cf5-11ea-9075-c398655473d9.png)
 
 Using the chropath chrome extension or an equivalent xpath browser we can check if the xpath will return the correct results or we need to be more specific.
-`//span[@class= "title"]` does give some results (one in this case)
+`//span[@class="title"]` does give some results (one in this case)
 the title is still nested in a lower /a element though so the final part is adding /a to the end. 
 
-By replacing `//a[@class= "title"]` with `//span[@class= "title"]/a` we have resolved the issue.
+By replacing `//a[@class="title"]` with `//span[@class="title"]/a` we have resolved the issue.
 
 
 
