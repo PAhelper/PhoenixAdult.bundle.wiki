@@ -7,7 +7,7 @@ def search(self, results, media, lang):
 This is found in \_\_init\_\_.py. I don't see it called or referenced anywhere else, so I think this is basic structure that Plex uses to call any metadata agent's search function. It is likely defined by Plex and cannot be altered.
 
 ```python
-results = PAsearchSites.??????????.search(results, encodedTitle, title, searchTitle, siteNum, lang, searchByDateActor, searchDate, searchAll, searchSiteID)
+results = PAsearchSites.??????????.search(results, encodedTitle, title, searchTitle, siteNum, lang, searchDate)
 ```
 
 This function call is found a little further down into \_\_init\_\_.search() function, and it basically references another function, also named **search**, but in a different file. This is how Phoenix created a dedicated search function for each site that is supported. A lot of things get passed to these individual search functions, and is the main reason for making this page.
@@ -24,10 +24,6 @@ Here is my understanding of each variable passed, in no particular order:
 **searchSiteID** = In the same function that processes the **searchTitle** above, it also matches the site name (when looking for site names to remove from the beginning) and when it finds a match, it returns the ID (that is, the number of the site in that big ol' list of searchSites[]) as **searchSiteID**. If no match is found, it returns 9999.
 
 **searchDate** = same function as above, when it searches for a date at the beginning of the **title**, it saves the date (if found) as **searchDate**. If it finds a date with a 2-digit year, it will return it as a 4-digit year (ie. 18-12-25 becomes 2018-12-25). If it finds spaces, it will return it with dashes (ie. 2018 12 25 becomes 2018-12-25).
-
-**searchByDateActor** = default is False and means a standard string search using **searchTitle**. True means it's a date+actor search.
-
-**searchAll** = True or False, if a match is found for **searchSiteID** this is False, otherwise this is True
 
 **lang** = this is passed in to the top level search function along with **result**, and I never see it manipulated, only added to **result** and returned to Plex.
 
