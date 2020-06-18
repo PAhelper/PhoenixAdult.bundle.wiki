@@ -4,15 +4,12 @@ The site code file has 2 major functions, one to search() for results on your ne
 
 A small example of a search function might look like this:
 ```python
-def search(results,encodedTitle,title,searchTitle,siteNum,lang,searchByDateActor,searchDate,searchSiteID):
-    if searchSiteID != 9999:
-        siteNum = searchSiteID
-
+def search(results,encodedTitle,title,searchTitle,siteNum,lang,searchDate):
     searchResults = HTML.ElementFromURL(PAsearchSites.getSearchSearchURL(siteNum) + encodedTitle )
     for searchResult in searchResults.xpath('//div[@class="sceneWrapper"]'):
         titleNoFormatting = searchResult.xpath('.//div[@class="sceneTitle"]')[0].text_content().strip()
         releaseDate = parse(searchResult.xpath('.//div[@class="reldate"]')[0].text_content().strip()).strftime('%Y-%m-%d')
-        curID = searchResult.xpath('.//a/@href').replace('/', '_').replace('?', '!')
+        curID = String.Encode(earchResult.xpath('.//a/@href'))
         
         if searchDate:
             score = 100 - Util.LevenshteinDistance(searchDate, releaseDate)
@@ -29,11 +26,6 @@ Let's break this down so we understand each piece:
 def search(results,encodedTitle,title,searchTitle,siteNum,lang,searchByDateActor,searchDate,searchSiteID):
 ```
 This will be basically the same on every site you add. These are the bits of information that have already been processed and are being passed to your search function. I have another page where I tried to explain the purpose of each of them, so I won't go into details but to say this line probably shouldn't be changed.
-```python
-if searchSiteID != 9999:
-    siteNum = searchSiteID
-```
-This helps the code focus on a single site (in case your code is supporting multiple sites in the same network). Best to leave it in.
 
 ```python
 searchResults = HTML.ElementFromURL(PAsearchSites.getSearchSearchURL(siteNum) + encodedTitle)
@@ -96,7 +88,7 @@ releaseDate = parse(searchResult.xpath('.//div[@class="reldate"]')[0].text_conte
 Same deal for the release date. The parse() function can take a date in pretty much any format and convert it to a programming object. Finally the programming object is spat back out using `.strftime('%Y-%m-%d')` so that it formats the date in the same way every time, even if different sites list the date differently from each other.
 
 ```python
-curID = searchResult.xpath('.//a/@href').replace('/', '_').replace('?', '!')
+curID = String.Encode(searchResult.xpath('.//a/@href'))
 ```
 This locates the URL of the specific scene page, then reformats it a little so it can be saved for later.
 
