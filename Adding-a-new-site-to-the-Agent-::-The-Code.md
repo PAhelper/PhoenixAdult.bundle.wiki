@@ -9,7 +9,7 @@ def search(results,encodedTitle,title,searchTitle,siteNum,lang,searchDate):
     for searchResult in searchResults.xpath('//div[@class="sceneWrapper"]'):
         titleNoFormatting = searchResult.xpath('.//div[@class="sceneTitle"]')[0].text_content().strip()
         releaseDate = parse(searchResult.xpath('.//div[@class="reldate"]')[0].text_content().strip()).strftime('%Y-%m-%d')
-        curID = String.Encode(earchResult.xpath('.//a/@href'))
+        curID = PAutils.Encode(earchResult.xpath('.//a/@href'))
         
         if searchDate:
             score = 100 - Util.LevenshteinDistance(searchDate, releaseDate)
@@ -88,7 +88,7 @@ releaseDate = parse(searchResult.xpath('.//div[@class="reldate"]')[0].text_conte
 Same deal for the release date. The parse() function can take a date in pretty much any format and convert it to a programming object. Finally the programming object is spat back out using `.strftime('%Y-%m-%d')` so that it formats the date in the same way every time, even if different sites list the date differently from each other.
 
 ```python
-curID = String.Encode(searchResult.xpath('.//a/@href'))
+curID = PAutils.Encode(searchResult.xpath('.//a/@href'))
 ```
 This locates the URL of the specific scene page, then reformats it a little so it can be saved for later.
 
