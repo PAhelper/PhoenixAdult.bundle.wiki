@@ -7,7 +7,7 @@ def search(self, results, media, lang):
 This is found in \_\_init\_\_.py. I don't see it called or referenced anywhere else, so I think this is basic structure that Plex uses to call any metadata agent's search function. It is likely defined by Plex and cannot be altered.
 
 ```python
-results = PAsearchSites.??????????.search(results, encodedTitle, title, searchTitle, siteNum, lang, searchDate)
+results = PAsearchSites.??????????.search(results, encodedTitle, searchTitle, siteNum, lang, searchDate)
 ```
 
 This function call is found a little further down into \_\_init\_\_.search() function, and it basically references another function, also named **search**, but in a different file. This is how Phoenix created a dedicated search function for each site that is supported. A lot of things get passed to these individual search functions, and is the main reason for making this page.
@@ -15,8 +15,6 @@ This function call is found a little further down into \_\_init\_\_.search() fun
 Here is my understanding of each variable passed, in no particular order:
 
 **results** = this is the main variable that is returned to Plex. It appears to be a list object containing: [ID (made up of the result URL and site number), result name, score out of 100, language] in a particular format
-
-**title** = this starts off as the filename of your video file excluding the file extension (or the metadata title if this particular file has already been matched in Plex, like if you're doing a "Fix Match..."). It then has a bunch of things stripped out. All double quotes, colons, exclamations, square brackets, parenthesis, ampersand, and the strings "RARBG", "1080p", "720p" get stripped out.
 
 **searchTitle** = at this point the **title** then gets passed to a function PAsearchSites.getSearchSettings() where it gets processed further and returned as **searchTitle**: periods and dashes are replaced with a single space. It then tries to find the site name at the beginning of the title and remove it. There is a special few lines of code here specifically for sites in the Babes network. It will go through each word one by one, and if it contains an apostrophe it drops that whole word out of the title. Lastly, it tries to identify if there's a date at the beginning of the title (remember, this is after the site has been removed...), saves that date off to another variable and then strips it out. Theoretically all we're left with at this point is the actual scene name or actress name or whatever search term(s) we're going to use in the search...
 
