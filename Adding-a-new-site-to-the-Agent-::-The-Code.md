@@ -35,9 +35,9 @@ searchResults = HTML.ElementFromString(req.text)
 This grabs the raw HTML code from your site's search page and plops it in a big variable named searchResults. It would be the same as you going to the site in your web browser, typing something in the search and pressing ENTER, then on the results page, right-clicking the page and choosing "View page source". We're are now going to pick through this HTML code to find all the individual scenes that were returned by your search.
 
 ```python
-for searchResult in searchResults.xpath('//div[@class="item"]'):
+for searchResult in searchResults.xpath('//div[@class="sceneWrapper"]'):
 ```
-This is a for() loop. It will run the code inside of it over and over and over for each time it finds a `<div class="item">` in the raw HTML code. There are lots of guides out there about xpath format, so I won't detail it here. The idea here is that each search result will have some html tag surrounding the whole wad of information. Here is a simplified sample of a search results raw HTML:
+This is a for() loop. It will run the code inside of it over and over and over for each time it finds a `<div class="sceneWrapper">` in the raw HTML code. There are lots of guides out there about xpath format, so I won't detail it here. The idea here is that each search result will have some html tag surrounding the whole wad of information. Here is a simplified sample of a search results raw HTML:
 ```html
 <html>
     <head>
